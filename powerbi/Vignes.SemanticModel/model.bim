@@ -1,0 +1,1283 @@
+{
+  "name": "Vignes",
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "fr-FR",
+    "sourceQueryCulture": "fr-FR",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [
+      {
+        "name": "Bilan",
+        "columns": [
+          {
+            "name": "Campagne",
+            "dataType": "string",
+            "sourceColumn": "Campagne",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Département",
+            "dataType": "string",
+            "sourceColumn": "Département",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Catégorie",
+            "dataType": "string",
+            "sourceColumn": "Catégorie",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Volume",
+            "dataType": "double",
+            "sourceColumn": "Volume",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Avant",
+            "dataType": "double",
+            "sourceColumn": "Avant",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Ecart",
+            "dataType": "double",
+            "sourceColumn": "Ecart",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Sorties hl",
+            "expression": "SUM(Bilan[Volume])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Écart hl",
+            "expression": "SUM(Bilan[Ecart])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Variation",
+            "expression": "DIVIDE([Écart hl], SUM(Bilan[Avant]))",
+            "formatString": "0.00%;-0.00%;0.00%"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Bilan",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Lignes = Json.Document(Binary.Decompress(Binary.FromText(\"jZa7blNBEEB/BaVO0Dx3ZkoqoII+SoEEXUSByEfxHfwYe33tuzPZdXAK23K0xzNnHncfH+8IsD30F7u7f3f34eX7j9P7l6/bmwtH0/7p58vz8/76dP/uypnPH09nKIxJ4D+HPv398+vby/Pv9GNN3U7/vPXc+QeZiYHXUdp20BeZmamjjBzfw/63ffPQHBWPb66zLgEgsDCl5DMNGTDoDdpKhQNbG1Iyj7Bp3Ii7BCgCrpJklQDRHGeib8RYNQWIGA2JJTjvAd+AGqULIEgSC4xU/S3ayhxRL95wWOqqpm2u65p3iVCJWSNZzEQnBZ2A0YF7Uq/MBQudxunssFSht07wDaxLYC0QiJLFTONGAHPTDdpCnUZnxpBY1FEgtht5lwiNGfdGOVssxYVwnPIl2Ii4cIdgqsJDY5EnSDZ1ygJ2yHMI8OSxJIuAqa1n2np5tX1id42Z1yTMbsRdAvQAVUwaS7pqbNPEEm5EWk2sRyAlizVb18bTWCxox9A2ZefkseAYVWkaioRb2QMTkOGxTm2v7dTKV3hHiOG0N8vZZCFK9CU4twttSF4+BpUQhskKE5snbcE6Fgo0dkwiayNDxFuRrea2V+88tyeNr6KjeUNd4R0R9lEFTB7r48wWK554I8rKXR99acNiZhnytFMWpKOo4s6UJNY27ttd5qEYuJU697O6XWJZUNo/3IgbG0/DPUmsGw/A5z0gG1FX5jBAbDisU9Z3/pzszDouZYLWWtJYuwQM2lyKgVu4E2vEMSzWYiBGm+2tgcctpbdvaBJZMyaX+QFJuiHbQl9nofIQWW944TFv+Jl10denILwlk6+ybeZztgO31EciPkTWXC3mhbzGjSseccPksVwHxHN5n/4B\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Source = Table.FromRows(Lignes, {\"Campagne\", \"Département\", \"Catégorie\", \"Volume\", \"Avant\", \"Ecart\"}),",
+                "    Types = Table.TransformColumnTypes(Source, {{\"Campagne\", type text}, {\"Département\", type text}, {\"Catégorie\", type text}, {\"Volume\", type number}, {\"Avant\", type number}, {\"Ecart\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Stock",
+        "columns": [
+          {
+            "name": "Inventaire",
+            "dataType": "string",
+            "sourceColumn": "Inventaire",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Catégorie",
+            "dataType": "string",
+            "sourceColumn": "Catégorie",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Couleur",
+            "dataType": "string",
+            "sourceColumn": "Couleur",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Stock",
+            "dataType": "double",
+            "sourceColumn": "Stock",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Stock hl",
+            "expression": "IF(HASONEVALUE(Stock[Inventaire]), SUM(Stock[Stock]))",
+            "formatString": "#,0;-#,0;0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Stock",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Lignes = Json.Document(Binary.Decompress(Binary.FromText(\"jZM9TsQwEEavskq9O5r/GZfQICoQ7WoLhBANggJxKM7BxXBQNtEmSrxu7OZpnj9/Ph47RpYDxkGo2++6m4fHfrt9f/546Q9M4awgBfvVnfa7FeLp8+v3pz+QoYaDa5v4fnv9J5CIpECsI/d3l1qWjBQgTWLU8nARvmLGqMXkKZGLIbqRFqshg3CLmNJCJi2A2CYGrSKWFsDrxDwsj0ivM9at5mGZSpEAKm3i/IbpqUGQfonYVrW8aC6KsiRGrapTDGrBmsBglUxktHgP28hKjcUApUVMxWK0qFmtX3yRlZNzEcjZRXwrK6GsP4RbxKiVtbsOJm1gsApiLQq8Tiw+IZrUJka0iFFK1YSuI85ZVR9hm7I6/QE=\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Source = Table.FromRows(Lignes, {\"Inventaire\", \"Catégorie\", \"Couleur\", \"Stock\"}),",
+                "    Types = Table.TransformColumnTypes(Source, {{\"Inventaire\", type text}, {\"Catégorie\", type text}, {\"Couleur\", type text}, {\"Stock\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Faugeres",
+        "columns": [
+          {
+            "name": "Inventaire",
+            "dataType": "string",
+            "sourceColumn": "Inventaire",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Couleur",
+            "dataType": "string",
+            "sourceColumn": "Couleur",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Quantité",
+            "dataType": "double",
+            "sourceColumn": "Quantité",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Faugères hl",
+            "expression": "IF(HASONEVALUE(Faugeres[Inventaire]), SUM(Faugeres[Quantité]))",
+            "formatString": "#,0;-#,0;0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Faugeres",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Lignes = Json.Document(Binary.Decompress(Binary.FromText(\"bdA9DsIwDIbhq1SZW8s/ie2sHIG16oAQYkEwIA7FObgYZGgbIW/f8Eiv7HlOjCwT2iSUxiEdbqf7uQ0SK2BpGYd/cny8rpc21JgFSGP0/LzbEBQFr5vJUauYgIRmjxEXA88xWmOOCLiRErXMFZgis7e8VALhGK2t7NK1NGo1wiUy3V3o2B+vUUu8gv0evXwB\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Source = Table.FromRows(Lignes, {\"Inventaire\", \"Couleur\", \"Quantité\"}),",
+                "    Types = Table.TransformColumnTypes(Source, {{\"Inventaire\", type text}, {\"Couleur\", type text}, {\"Quantité\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Scores",
+        "columns": [
+          {
+            "name": "Série",
+            "dataType": "string",
+            "sourceColumn": "Série",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Départs",
+            "dataType": "string",
+            "sourceColumn": "Départs",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Méthode",
+            "dataType": "string",
+            "sourceColumn": "Méthode",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Mois",
+            "dataType": "string",
+            "sourceColumn": "Mois",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Cas",
+            "dataType": "double",
+            "sourceColumn": "Cas",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MAE",
+            "dataType": "double",
+            "sourceColumn": "MAE",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Biais",
+            "dataType": "double",
+            "sourceColumn": "Biais",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "WAPE",
+            "dataType": "double",
+            "sourceColumn": "WAPE",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Erreur absolue hl",
+            "expression": "SELECTEDVALUE(Scores[MAE])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Biais hl",
+            "expression": "SELECTEDVALUE(Scores[Biais])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Erreur relative",
+            "expression": "DIVIDE(SELECTEDVALUE(Scores[WAPE]),100)",
+            "formatString": "0.00%;-0.00%;0.00%"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Scores",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Lignes = Json.Document(Binary.Decompress(Binary.FromText(\"lZrbbhzHEYZfhdC1MOiqPlVf+iIIHMRJYOfO8IUc0QkBiUpEKUCeKg+RF8tX3b3U7HJnhksBC7kpd0+d/kPP/vzzm+/+/Jc3b+/e/O7x6f7jrx/u/e9/fHh6evf3+7t3798/fHn4zZeKf+Tsn8latSVZLBaSL6iZhEWraM3NF+oi2Uqz+uaXt3fPJ/zh68OHD/dfdg/wj1hbiovVkrKaL0guOS0WJHJE/7eLRE1Sw9n+1yL4/OnXr09f7i8jqK3xjElbtL6s0aIsKiql5BFBkKyFcA4ieHFA318stCU0S6HVHkGSzJYpaYg2Iqi5Sih2GMHTu8enu38+/O0yhCipsgnF0FGEGGteSjbNkscRMRQiDUchvDyhf2gRW2qsphZmWUKlLOw/YrAlhyQpyGYMP3z6z/3jIyd8/XwX7zjmIogq1trSYv/Tf2elJorbf3riAodYCyFuRbFzRv9birksYfxcXeAIYggtbcfxp3f/++9v5Onh6dPj48P954swckklLSEn/oziNAthMel/Rqo0K/nbjGL7hP5RK6kv3545+3aLfltoS/RupRW2Yvjx4T21/se7zx8/PT786+vlSORotI+l1nPdp7wQlDSzKmWMhNVEZLIVw/YJ/SNkSUuTkIrEqwu2SEmisWzG8NN3P37/w3cv4ChGXaq0WLXnQqllWXJKTESaw0zVQY+tJ7/ct29bNNgSS0s1jcbJzDRIl0jz2DUVcM+OHvfu4fHL/ed/3z9+efj0ePHs9L3SftlaLKPfyYUnOkqJo9JLTTWYbGZ995D+AeikJZdayFM/NAYSX0NxDB2JryWkaO0QjFZ4PZA49bG15KV0OqAte26MZ16yStAxxyA2v3JwfT0jjBN6DDR2VdKSIYEx1lqaLBBOqDFNQKVWIestlHAWQ8iBHa0EMtN3rNnRJzLDYwAYjxJybYcxvDihP7IVqQWwU41t7AcptCWJ0KgyYlDQVu04hjVkr4OoRUonX5hz8AwEoQsHtzIPZTCYvKq3sMIqCiE9RusLyZ6JiwQCoIqmMtmfKhXJ2+x8FbPXcUDNwZx92DJurYQlQqiaNkPZOWbEAmaWyBj7T72+0hZgsAW5jRzWsbQSM1mHjEX7MpAH6yWXUW0iKwNZLwnogB3WcUiGps85DYKIa8ZAsIVcQtme8WvwfVYTaF8LudEMJV9fgeegjRs54iwS6hkXQdrZBMQXK9BEraq63V7f4PxsNlrgYSNIFUYdwHFXH6mVPHYGazN43OyYJ9ZzzbTJUiIzN5gzVpBwafAHWDLnmqHTVm9lirPHR4bJgngBlXrXpARoww6OsjYeP1Js3Vbdu6cMnKVZEUckJsUBgkh6lAzPT3+OXtWMNM9TaHz/+xvNA9gEowJ0CL0hXLMBFQvgSF16HASlufp/rI94rXuQpl5nxKulIb4q6g5lU2KrIybQq7lEPwzhunsAiooqw4XQDlOMW4MdpNKtaYSgKcR0qvh2CFftgxKD9pREObUUehgxEkqdBIveM1fGhzFs+AdGt1Xnu+Ymof8yBkVGNhWRNoKQKNUsHwVx3UAwSDHpAk0g6mfiAq21tFqB8Ml4rZm2k4a6EsaRheAU5hp8yDJ9j+BOPbLU9ficvxRo2bgVyIGHEKC6MOIrnmD4BMP4bQUlW+mvaJuRHJgI9bkSlBhKsKQxl5qp+lkgVRxJZCuQfRuBvK5IkJVtQNmAf/D1N2fhfisl2R6OAyOhcJlLWMY86kxfc7eS4D2ocBzS3NOpbsWxbyXE7ZDROiInm4i0bQw9pjqN5HEEjaASN+O4aiak4G4B7yxiOkgBeAdZERplhEOlQwOFNx/+mpvQTAN298w0zJOMgzJZ0VoHr/nFRxY5eOI9PwEgBZ+GjJHLAygUjeznwp5zqjEw8NxmDx0aCuAJnQ1IAx55CAEFzHUBP9qzWUTnMjV6C02s6S4mFFNenBVk6j2gD14VZ/9xq8KvYTyCuYEoVmTnfIBIEpdF8SRoGGm4IjF5cxxadBtZb+GKszh47JbcqZC1qTER52gz6Tcsk/CIMeVyA1us4qCeTBuJYQTCFE00KIXGN2JiBnJYGRc3t/DFWSAucBgxb9JxIURkoaAr0eRIy5EtWiC2cMjcG+YiQUG0L2wHOoxbLWwLaAJdtxymk/S/a97urEN3gf+iHlTWEcLGSsIS+Z2BSp29BfGJC8NbOGPdXcagh6V+u8t6uYLgbGSzbsdyZC4AakEqNLFYat9TY6BSa7/hgi5izdstrHEWCf97WNsLLQGfSn+taMNCo9m2ifzIXiSkQaC/8HMWewki6I2zNOuzMyOh+/D+t/DGur+CX8jBcH4zOy41EbaKa8FeqEwV3RoAads1uW4vEGc0kd8J+ciP+Sh+b+1Xv00mKUXic1dwSB2rp85ChwB8hpWf18kRaYV2wq2w98BbgBJAO6K7XYsRfY+4dD80MBd1Bf1hT5W5ni2bc3HOupE+1lWoIKCjE/kJfVmBdid0dEictLXAl+352uuvn768+/AKBllTIZihfn9TzAZyWE1GO9HMVGHiLuHxc3HIa62G+vsO8hUsJhvDR/fKEmNuuUzrx+Q53rwijg23QQ8xfVArcDWuupqnL+DI6skwuTeGMY/juO43kiUfgpqV3u07aqyYNB+DcOIPbJqcFNtuHFuOw0WJ+nuVMgfEUkZHZC/HmD1yyW/L6Zp8L5ANzxFRbQkTkxChQ0RXwbzSTXBjGO8YloxyjCdvdjWUQ9dB5jvsPrsO9VnPfoHHn3mOO9q4110HvkPxd6WuXcbLFSgEo/uy9rc4j0L16dr+tmIil8YOBM9ehKRp0xLTdjD73kNdULc1Zbj1oMnCGYmUioDca7Ij9xEL2gCV4gph4gAz6hCWLaQTtaeYY90Zl33/oX4VScKy+/4hHBtyXsiRSTm94CNgRMXe4F91IIqWQh7m7DTU1w2n7yPutZ80grDzKdoO4KoHaQpwI3sqiDLhPVMBBhB07zsbTw0L7MLVK1xIAdkxCAi1Nr1NKZYw0KiQMk2U4Bi07QzHsQ9JAGDDMftr1dOLYqTvwmeJ8xJ/6aok7g37T58+fry/e3//dPdhgMvltHe/o84ciKtxm+pwAiTSrzbtP5Y0hLIzH3vHjK7K6i9YsSA2cF0dVJZu2udt/uIvqjHYt7HiuWBMTDGGw9h3iLkcAWbyhKQY/wZfJSV4993Ci2uGJ4LIgCS/PppewS8Q/T1Ti2XeAaB9EdvtNmY81yvUFgKBWGSYddjKml81JM6bHO/fREh2ecyr3VUW+AnIACWrnIBLqt/GAcFp1iX6q678mrps+ivMdDQQ0HXeVPLJL/EVHJgA6V+CKMxuuI0f15UxR8FFGmQ/3rpSJHZf/H0O5n1EE/xuWS9n8yaPlT094nzYTq/PXqy42hf/FsSNDLmuDh5B0vpK6+UKjhFRoWkP1A59ljEtnpjgCN/zpsKi3/rl9uwcvDwvhMXrnVaisySvnz26risXJOmeL+0h2qHXMkwKPhtR6V9Bedu/TlJy7q9yop28lmbAYieaI7eF3c3WLx50SKJE07mdgB+e3XzQ4krgVTR5FgPKhLlUMLmM+2rmr0X/pkWt9fmNiPnr78vKHzou6F0iUOyOfcpIJIXguCxOwYcKs4jMv2zeGz1XQiYgT5D0sKbNMJANuAoarM2SO9/rLrkcuq7sHgWbCE7520zvrVib+beSigVpp4HkgV7U/JgtL+8kYvO7uTYvY72RzPwdWX2+VwswjLUdWN47aPpIcWSuNdFCk2UwXpWZ9Hu8KZUIuvVvov3yfw==\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Source = Table.FromRows(Lignes, {\"Série\", \"Départs\", \"Méthode\", \"Mois\", \"Cas\", \"MAE\", \"Biais\", \"WAPE\"}),",
+                "    Types = Table.TransformColumnTypes(Source, {{\"Série\", type text}, {\"Départs\", type text}, {\"Méthode\", type text}, {\"Mois\", type text}, {\"Cas\", type number}, {\"MAE\", type number}, {\"Biais\", type number}, {\"WAPE\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Projection",
+        "columns": [
+          {
+            "name": "Série",
+            "dataType": "string",
+            "sourceColumn": "Série",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Méthode",
+            "dataType": "string",
+            "sourceColumn": "Méthode",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Mois",
+            "dataType": "string",
+            "sourceColumn": "Mois",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Valeur",
+            "dataType": "double",
+            "sourceColumn": "Valeur",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Bas",
+            "dataType": "double",
+            "sourceColumn": "Bas",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Haut",
+            "dataType": "double",
+            "sourceColumn": "Haut",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Cumul prévu hl",
+            "expression": "SELECTEDVALUE(Projection[Valeur])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Borne basse",
+            "expression": "SELECTEDVALUE(Projection[Bas])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Borne haute",
+            "expression": "SELECTEDVALUE(Projection[Haut])",
+            "formatString": "#,0;-#,0;0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Projection",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Lignes = Json.Document(Binary.Decompress(Binary.FromText(\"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\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Source = Table.FromRows(Lignes, {\"Série\", \"Méthode\", \"Mois\", \"Valeur\", \"Bas\", \"Haut\"}),",
+                "    Types = Table.TransformColumnTypes(Source, {{\"Série\", type text}, {\"Méthode\", type text}, {\"Mois\", type text}, {\"Valeur\", type number}, {\"Bas\", type number}, {\"Haut\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Produits",
+        "columns": [
+          {
+            "name": "Produit",
+            "dataType": "string",
+            "sourceColumn": "Produit",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Famille",
+            "dataType": "string",
+            "sourceColumn": "Famille",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Année",
+            "dataType": "string",
+            "sourceColumn": "Année",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Chiffrés",
+            "dataType": "string",
+            "sourceColumn": "Chiffrés",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Codes",
+            "dataType": "string",
+            "sourceColumn": "Codes",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Stock",
+            "dataType": "double",
+            "sourceColumn": "Stock",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Évolution",
+            "dataType": "double",
+            "sourceColumn": "Évolution",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Stock sélection",
+            "expression": "SELECTEDVALUE(Produits[Stock])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Variation annuelle",
+            "expression": "DIVIDE(SELECTEDVALUE(Produits[Évolution]),100)",
+            "formatString": "0.00%;-0.00%;0.00%"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Produits",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Lignes = Json.Document(Binary.Decompress(Binary.FromText(\"jZTPattAEMZfReicDDt/d/dYCgmFhvrUS8hBxCI1CDfY1qFv1DxHXqzj2KnktaNIgl1YND+++fbT3N/XN03/9Pp3027rq6r+8mOx3ygQ7/dhiWisEDW8PX6y7rvu4ar6sF5O682MEYj/19fXBjlZMMlUT4G0EMJeBDoCYYAkOaK/kyArFGlWBgkjRU6KQSXFaAfSXb99bHbVsq2+9+u2u+DQQcHRj5Erk5XyXnRYWIkg2rm1kxAtIAEdQuNuBCQmocA8oxub6mbR/NlWX5vdr2bT7j/5dntiAr2bOrusSAdGCWB47sDHhCIWaCQQ8km8LHvzkrH+BFUEw08CYBpQTubkRlrUI2r1+Py77/ZOLlbrdnchF8PFUBbJENOF5iYxZyFJmkBGuSf00CAlRpwjq8iLEEmEPIo/RkiYNLtrc3hW8FgsuU8jfZD8Ubajaz+brnt9aatlXy2aTbNcbS9EaViE/Ro0nNv2GafIllBUwJPfHIKGFIRxnrAiaiQmPidGQCFgiSpReB6xTNzbbJWB6KORsybLPtEe/gE=\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Source = Table.FromRows(Lignes, {\"Produit\", \"Famille\", \"Année\", \"Chiffrés\", \"Codes\", \"Stock\", \"Évolution\"}),",
+                "    Types = Table.TransformColumnTypes(Source, {{\"Produit\", type text}, {\"Famille\", type text}, {\"Année\", type text}, {\"Chiffrés\", type text}, {\"Codes\", type text}, {\"Stock\", type number}, {\"Évolution\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Marche",
+        "columns": [
+          {
+            "name": "Couleur",
+            "dataType": "string",
+            "sourceColumn": "Couleur",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Volume",
+            "dataType": "double",
+            "sourceColumn": "Volume",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Prix",
+            "dataType": "double",
+            "sourceColumn": "Prix",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Oc",
+            "dataType": "double",
+            "sourceColumn": "Oc",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Volume S17",
+            "expression": "DIVIDE(SELECTEDVALUE(Marche[Volume]),100)",
+            "formatString": "0.00%;-0.00%;0.00%"
+          },
+          {
+            "name": "Prix novembre",
+            "expression": "DIVIDE(SELECTEDVALUE(Marche[Prix]),100)",
+            "formatString": "0.00%;-0.00%;0.00%"
+          },
+          {
+            "name": "Part Oc",
+            "expression": "DIVIDE(SELECTEDVALUE(Marche[Oc]),100)",
+            "formatString": "0.00%;-0.00%;0.00%"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Marche",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Lignes = Json.Document(Binary.Decompress(Binary.FromText(\"JY47DsIwEESvErmG1e56f26RuABtlAJQRBNCEeVQnIOLEdvlaObNzDim22d/zek0pDMJoLGVCK2agImVJEpVoWCskqnkNJ2Gym2/b8sxuFLOgdZqHMg9S2hrcQbFSgp17rLc12cLGmA4mUnp82CCUbJ4leVwmZXZtXPXdZvfj6VfRTgW3QvWjXVflvowgyk6CR8Ppz8=\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Source = Table.FromRows(Lignes, {\"Couleur\", \"Volume\", \"Prix\", \"Oc\"}),",
+                "    Types = Table.TransformColumnTypes(Source, {{\"Couleur\", type text}, {\"Volume\", type number}, {\"Prix\", type number}, {\"Oc\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Pression",
+        "columns": [
+          {
+            "name": "Scénario",
+            "dataType": "string",
+            "sourceColumn": "Scénario",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Offre",
+            "dataType": "string",
+            "sourceColumn": "Offre",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Résiduel",
+            "dataType": "string",
+            "sourceColumn": "Résiduel",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Production",
+            "dataType": "double",
+            "sourceColumn": "Production",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Ajustement",
+            "dataType": "double",
+            "sourceColumn": "Ajustement",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Volume",
+            "dataType": "double",
+            "sourceColumn": "Volume",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Solde",
+            "dataType": "double",
+            "sourceColumn": "Solde",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Écart",
+            "dataType": "double",
+            "sourceColumn": "Écart",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Production IG hl",
+            "expression": "SELECTEDVALUE(Pression[Production])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Écart comptable hl",
+            "expression": "SELECTEDVALUE(Pression[Ajustement])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Sorties simulées hl",
+            "expression": "SELECTEDVALUE(Pression[Volume])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Solde hl",
+            "expression": "SELECTEDVALUE(Pression[Solde])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Variation stock hl",
+            "expression": "SELECTEDVALUE(Pression[Écart])",
+            "formatString": "#,0;-#,0;0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Pression",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Lignes = Json.Document(Binary.Decompress(Binary.FromText(\"nZfBbmM3DEV/xch6LIgUSZHbootuuumyg1mkGaMJME2KOAHaT8p35Md6Vb/gaQB5/OQAgQHFVM7TveLl+/z55uf3tz+eXu/u39+Ou8Pj7vlw9/rt5tPu5qfbY/v49eGxfVRWl2LJmbJb1LbmEeo5eT79tCWrmTxzMilctZa2JqbEFaVSnYilrZGoMUmKuqx9+bS7jPL+9vXh9ixO1JLFE+kFnMpSRRJFh6Mc5pzwrQmc23/OoWALZclJywWWCAvUau1YHN+rkmqeYPn9/e356RxNTvmCRKUqWVjKnUSqZgXHtEmhTpoPwxRWqpxYo1qJmDFMbWeAUjdxZ1sU4tCchJa1zTidaQZIm00ThN9kpUcKE6qp2izSYpwBzlbjaAYJajN1PG5ulBPJJM9qngHRBvM4wXKUpJPLuBTDcW1S65fb15feOSK1Ms4VTSPUfMY5LlkNpSpCKPn/WExUsyb3ZW0bS2ebAc9W28A1uWii3PHA3ShPXKZ4Fs8MWDZ7BgZh1Ip3MBFEphBqBmY1zABng2FCcril6FSqosGa8nci/fbvy/1fh93D49397eOf729Xx1KFCwN69WQFdqVm21hLzSI3237sdpFiOpGGJIH+G46AXEursGK3qFtJ5sJohCGcA20ucV+b0fY4UtGNHBNBNGJADLfbmqwTZc8lKxGSyINKLucZrk6hM6oAARLwWloLKuHSj902kUwH0FCcnKUgjrl2D5KDsRsu0wTNXPaMfVJN2ZL1tdlb7CRItJ1lIneGAuVCGBESdQLtyUqtmqpkLpbpPMd1oTOWRoswhsfoStXx75N+7HYZYzpvhijEhlU8fldayLGb180oc1Ez5IAcGfM0fVebIUqGyFtBJmJm6A/Sgpaa9KTLqZfghBpDRU/BfVoYDn8/PxwPu6+H4+749PzycDhenzR4y6HAYJYx08cCgvHDvQUvzq2eSgt24Za7y9IWkPmwGcLUKCrJSwfjwvha2ATMZN6MSFxJpSamlcQUA6OmIttJZhJnQMGGUTqjm3Xi7JtcirHNxYLzj21yfeiM1WEMaQidEi6n0tbQjBA6y9JWmPncGQGZWI52Y1YgwTDAjtyZBJqMnhFNoJehr5iuNLjK7UpXn6OZCZ+hbdr5tQ63kuzxjpqpdV8kj2b+IcqV+TOUKPAAjvyhIDv1OaiKuR75syxtIpmPoBFNxVuotATuaNrcVBBBMzSTKTRAEQSOFyDziuKCvxvEnkCZyaGRVWoovIUcWjH2MFqbl7g6EFsQffkP\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Source = Table.FromRows(Lignes, {\"Scénario\", \"Offre\", \"Résiduel\", \"Production\", \"Ajustement\", \"Volume\", \"Solde\", \"Écart\"}),",
+                "    Types = Table.TransformColumnTypes(Source, {{\"Scénario\", type text}, {\"Offre\", type text}, {\"Résiduel\", type text}, {\"Production\", type number}, {\"Ajustement\", type number}, {\"Volume\", type number}, {\"Solde\", type number}, {\"Écart\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Erreurs",
+        "columns": [
+          {
+            "name": "Origine",
+            "dataType": "string",
+            "sourceColumn": "Origine",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Écart",
+            "dataType": "double",
+            "sourceColumn": "Écart",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Erreur signée",
+            "expression": "SELECTEDVALUE(Erreurs[Écart])",
+            "formatString": "#,0;-#,0;0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Erreurs",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Lignes = Json.Document(Binary.Decompress(Binary.FromText(\"VZRLjuRACAWv0qp1G/EnOUur7n+NeR45bbwruUIkEMDf30dZ5eA6TD6/P592VTFi7q7Iz/f3ZxPrIla6iJO3BduL6MP4JAoxIsg9w9wGIXzFyMr0JmvmyJqEXDE8zEwI37hrviJ6xQhbGU7tWfMVPVguwlKqkrhdQnQSeug6Cc3yClIzlnrFsCuGn3UuElbU0pPwK1NNNg8yteUWk4idR0knql0GViaRVwwpjRTyhUri9cr2cqRoCJPJEkPyA9lijkACWZQR0vyKss0czmppZFHsyQO51RzWiuaTqKIpsye3m0O9JZPK0eCeBd1y8MsklUJWuT+IPXaOTORAlcYdaxLbzqGJdjAl2qejIHv0HIKW1cI7UmIvZPs5zJcyBoUFpmoicdesGKOmCgvnF5J3zalRCs1R7T6RemoWXkJi1j2aa48izFvZQs0V/s52G5JetU5B2J3WQdyCFEMUmOpM+J6vPLvDJZh7YUNX5iu3Hl2KOSJHS1SfV/yxE8mpfsaA45gE7PT/TNkafSN2ZbRtItuOnH8wn/VCgUxk20GGnha08BzLK5Vtp9eyKpyTEo5XKnkfnIIUWombZa9ntptoTIFjNdR1HC1/1CARzD2FoSztSTxqxOs8WrUq1yBuNVjMxF6wtvGrrbca9fRyCg9eXZPQ+2jhVhmFBrc8RIyzJtjQInQLh+9F7MUxU4THiWZMWUziNpMpC9W6mUtPYoux8xbBLvbY+0VsL4oRNMaIcC9/EduLnjuJuyeOOZvA1lKycLACC4Xd+Xy//wA=\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Source = Table.FromRows(Lignes, {\"Origine\", \"Écart\"}),",
+                "    Types = Table.TransformColumnTypes(Source, {{\"Origine\", type text}, {\"Écart\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Corrections",
+        "columns": [
+          {
+            "name": "Série",
+            "dataType": "string",
+            "sourceColumn": "Série",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Départs",
+            "dataType": "string",
+            "sourceColumn": "Départs",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Correction",
+            "dataType": "string",
+            "sourceColumn": "Correction",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Mois",
+            "dataType": "string",
+            "sourceColumn": "Mois",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Cas",
+            "dataType": "string",
+            "sourceColumn": "Cas",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MAE",
+            "dataType": "double",
+            "sourceColumn": "MAE",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Biais",
+            "dataType": "double",
+            "sourceColumn": "Biais",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "MAE corrigée",
+            "expression": "SELECTEDVALUE(Corrections[MAE])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Biais résiduel",
+            "expression": "SELECTEDVALUE(Corrections[Biais])",
+            "formatString": "#,0;-#,0;0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Corrections",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Lignes = Json.Document(Binary.Decompress(Binary.FromText(\"jVe7bhxHEPwVgbE46Hf3hAoMw07swJmgQIQvIEBRgE0F/nvX7PDAu9PuchksiQVR21NdVd3z+fPdpz/+vPv44e6X539P3x6eTuPvh39+vIzfMR5a42kV3Fv3cOPlhZhoNPfqKv3uy8cPq0jfvv93en4+3YBpz5DGphmW48V9iUuL0KCeO2APj08nltvSFLU01yzRvqAlSs0kd6NtsNPfj1/XKktrpuply+t7T49WKKzUrsB+//H49HR6+Zmv5SFJ2qRS2GzBMTNvnCzutIXzE1uzJHFrlcSE4wwoFQe4OjkRb2PdkjUe7uhgM+5lPOtSsqIWnbq6b4LdkrU8LDgbOolKeMGSEBxySMQjNpk/szVrkwWwhCoameOsC1Yy5AFFZEXtNPGNsEu0tA59iQ1tTsq4QqiBSdbcU+sbZ1fVlUOeTAWRLUdnNCCbo51KO3BvrF2hsdbSvl61iO6+i1lTUxhgUxvXrC1VJEiiBpkT+/RkWmorQlmeB0R2gQWlonVlxJ2mJaP6UH4QulJHVHaBxgS5VpMAYzMu7s07arPinrYNd8vYKxoEby1gp24yi7MEh4CiwD8uaL/9eiTH0H9WRuvcar5xCQb7YiSqm1DrQcaxZE8RRPrq84wwxCIhN2oHbTXJuJTUmywdpSm0iCZZ0Ixvo61GGXdl8taNlHJmWQWOjg67ml2h7WYZUwx9QgkuuQSsJYzUtLqI+xbQapjxYF1bqpG/qsYpIZQwPztpDWotywQQiZk0nCTLG4viBqAq4U2stShjxCvaNsTvpTPLiEow8GB5pncVdulvNSl0sRNLTC8pYkIgYOsItT1VrKaZCmeB/94NOljeQ8IU+ILhW3xIZZeA1ju6gMzPhB2XT8DkHW8SBUo/IrSrAjkVUwXpoxJ9ag843pQ7viHvSe3S6gWZjUIYJ5uFw/ZeGOcd4qMDYrtAGwbwhAUw8Dym/UEYiEMweRyR2wUa1EaKeGXYk3yKBL1plC7F22irmaZjBxqhD3Pb5EwwsFrAGRifE+yv7y9fn46EWmjHOVkFP0tuJDB6Y2bp54VqFWwj1jrENtaXscbMWIPTsRipC+Mru4CrySZgHPEvKYQImIickHBI6nnorQOuhhvKQQgBL2yMuo/LiLfy5mFGqTeA+/mG5Q7sZSVES/MbcGwDC6Pebaj1hOsYlxjvyFx5HX2K5YqwjmD56rYHt5pyyDTGwLKI4Kk6rGwjxxO+q52TriadwKHYjUL6GM4TrrDH4LSCWb2nlbWsMyZCLVj5EJRT2IVY7tgkeh+r3CHpXYWJGrK44bjGnDMTsOb0BuNK9TqovUtI1DP2oiEVlnMwoErs+S5IqmPqu068QVfD5QfRMgc1jNah546FP3aavJJ52JpxScCJSUZYzhPjdtXgPWRePyTACzxj1aSWgt3UXy9Erg4C8GS+ZfD94EMnCmzFuCrM094H9igswLgAYEoekuBlgSMwcefAlaqfrzSwBqZtxxqVKPDL/w==\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Source = Table.FromRows(Lignes, {\"Série\", \"Départs\", \"Correction\", \"Mois\", \"Cas\", \"MAE\", \"Biais\"}),",
+                "    Types = Table.TransformColumnTypes(Source, {{\"Série\", type text}, {\"Départs\", type text}, {\"Correction\", type text}, {\"Mois\", type text}, {\"Cas\", type text}, {\"MAE\", type number}, {\"Biais\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Alertes",
+        "columns": [
+          {
+            "name": "Mois",
+            "dataType": "string",
+            "sourceColumn": "Mois",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Département",
+            "dataType": "string",
+            "sourceColumn": "Département",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Contrôle",
+            "dataType": "string",
+            "sourceColumn": "Contrôle",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Fichier",
+            "dataType": "string",
+            "sourceColumn": "Fichier",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Ligne",
+            "dataType": "string",
+            "sourceColumn": "Ligne",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Écart total",
+            "dataType": "double",
+            "sourceColumn": "Écart total",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Écart au total hl",
+            "expression": "SUM(Alertes[Écart total])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Lignes à vérifier",
+            "expression": "COUNTROWS(Alertes)",
+            "formatString": "#,0;-#,0;0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Alertes",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Lignes = Json.Document(Binary.Decompress(Binary.FromText(\"ldDBCsIgGMDxVxmeZzg/Xe7YqW51jzGkpIRh4CzqkfYce7GcrRjDil0UEf/++PZ7RAllmAAmGUoTtLoeVb/flHG6lk5fTKVPlTYHZZ3UJlz6J7C41829PwDrVwxQCABUpklIckz4JKkO0rrqfLGNLw4ZNslQntH8Exm51tIe57n4y5Xl1NNirnfyt2vIAM+LmGvTtVZeazfTJt4zIyI6s3H2jy+kRF4sY7zdw3at6VrV4K3V3idr1cyzFiRYKWP+qwj16xe/3UMWCGOoLJ8=\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Source = Table.FromRows(Lignes, {\"Mois\", \"Département\", \"Contrôle\", \"Fichier\", \"Ligne\", \"Écart total\"}),",
+                "    Types = Table.TransformColumnTypes(Source, {{\"Mois\", type text}, {\"Département\", type text}, {\"Contrôle\", type text}, {\"Fichier\", type text}, {\"Ligne\", type text}, {\"Écart total\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sensibilite",
+        "columns": [
+          {
+            "name": "Département",
+            "dataType": "string",
+            "sourceColumn": "Département",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Catégorie",
+            "dataType": "string",
+            "sourceColumn": "Catégorie",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Choc en %",
+            "dataType": "double",
+            "sourceColumn": "Choc en %",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Total",
+            "dataType": "double",
+            "sourceColumn": "Total",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Impact",
+            "dataType": "double",
+            "sourceColumn": "Impact",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Total simulé hl",
+            "expression": "SELECTEDVALUE(Sensibilite[Total])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Effet hl",
+            "expression": "SELECTEDVALUE(Sensibilite[Impact])",
+            "formatString": "#,0;-#,0;0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Sensibilite",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Lignes = Json.Document(Binary.Decompress(Binary.FromText(\"nVS7UsMwEPyVTOpEc+87lamACvpMCmago2LIR/Ed/BhyLBSFcWKDG4/P2lvt3mO/X++OL6/rzWq9e3waXlvU4eXspq4JFIZn/IPETinX0GGzmkCfjrqgAFNyOKNdMmpiuAEemUVRMiTumLkEPdkN4kobkSUSnGmhfUyhRkIlE9CWvoTm+apONQ7jpup0hzmZ1WADZILm5vDjhr8PdxfVAVMCSNj5KwUsnvIUc0OPVyQwkZykQ1OQ5Eh2C10bQ9zKyb60KFjQ06Ir+I/1qajqFANm701eQFiluqOINV0ltEBpNTkjWdbmaAlNeXz/9fn+fHz7mJghwYCAFP0UQJgnmk1Q/RJ04Hb8VGYnkZbyaoJ6AVMm7dVviY2olf4afmG5JpB1pJDUoe+wZbw/Y8WGmXrjlsmuvqvmKEPY2TZj++V0WXbSzCm6DaRorJJQ5zKMdKXpHLFvnS1L6R5rI3s1Q50ytKDcb4ctOiFG28jXEvyjdJfTZghm/eJfSFylBzOG9KtpofLR/FJiZaDm9HCvX94fvgE=\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Source = Table.FromRows(Lignes, {\"Département\", \"Catégorie\", \"Choc en %\", \"Total\", \"Impact\"}),",
+                "    Types = Table.TransformColumnTypes(Source, {{\"Département\", type text}, {\"Catégorie\", type text}, {\"Choc en %\", type number}, {\"Total\", type number}, {\"Impact\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Juillet",
+        "columns": [
+          {
+            "name": "Départ",
+            "dataType": "string",
+            "sourceColumn": "Départ",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Réalisé",
+            "dataType": "double",
+            "sourceColumn": "Réalisé",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Naïf",
+            "dataType": "double",
+            "sourceColumn": "Naïf",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Lissé",
+            "dataType": "double",
+            "sourceColumn": "Lissé",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Gain",
+            "dataType": "double",
+            "sourceColumn": "Gain",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Sauf",
+            "dataType": "double",
+            "sourceColumn": "Sauf",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Réalisé hl",
+            "expression": "SELECTEDVALUE(Juillet[Réalisé])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Naïf hl",
+            "expression": "SELECTEDVALUE(Juillet[Naïf])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Lissage hl",
+            "expression": "SELECTEDVALUE(Juillet[Lissé])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Gain annuel hl",
+            "expression": "SELECTEDVALUE(Juillet[Gain])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Gain moyen sans ce départ",
+            "expression": "SELECTEDVALUE(Juillet[Sauf])",
+            "formatString": "#,0;-#,0;0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Juillet",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Lignes = Json.Document(Binary.Decompress(Binary.FromText(\"bZHLjcMwDERbCXyOCXL4ryVw/22sYhlZC7AOOgykeQ/k57OBITvnrrK9X1shuA3E1/lmreyRtWZgFfeRdafHmQnDAepmhtkZ7TCHU8PSRHQ73q+TiBvRnKNlaX+yyNKSYopxR2LWG5AhpFKiqMsisp1kqPR4+kPqDTmcNHxFPmkYG0qpIpiNL2QYJ4lqd8xIkBwUHAjt/AHtH5hh5pZr+ZMEtMZcKRwGnVNFpaqSWvqomQ7JiSIXE/Rtqn4jWlXburMni+/uSpy8bZTJtNAcDsbulT2B0jWAjArF+Hgcfw==\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Source = Table.FromRows(Lignes, {\"Départ\", \"Réalisé\", \"Naïf\", \"Lissé\", \"Gain\", \"Sauf\"}),",
+                "    Types = Table.TransformColumnTypes(Source, {{\"Départ\", type text}, {\"Réalisé\", type number}, {\"Naïf\", type number}, {\"Lissé\", type number}, {\"Gain\", type number}, {\"Sauf\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Seuils",
+        "columns": [
+          {
+            "name": "Rythme",
+            "dataType": "string",
+            "sourceColumn": "Rythme",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Sorties",
+            "dataType": "double",
+            "sourceColumn": "Sorties",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Bas",
+            "dataType": "double",
+            "sourceColumn": "Bas",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Médian",
+            "dataType": "double",
+            "sourceColumn": "Médian",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Haut",
+            "dataType": "double",
+            "sourceColumn": "Haut",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Stress",
+            "dataType": "double",
+            "sourceColumn": "Stress",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Bascule",
+            "dataType": "double",
+            "sourceColumn": "Bascule",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Sorties hl simulées",
+            "expression": "SELECTEDVALUE(Seuils[Sorties])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Stock bas hl",
+            "expression": "SELECTEDVALUE(Seuils[Bas])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Stock médian hl",
+            "expression": "SELECTEDVALUE(Seuils[Médian])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Stock haut hl",
+            "expression": "SELECTEDVALUE(Seuils[Haut])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Test écart nul hl",
+            "expression": "SELECTEDVALUE(Seuils[Stress])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Écart de stabilité hl",
+            "expression": "SELECTEDVALUE(Seuils[Bascule])",
+            "formatString": "#,0;-#,0;0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Seuils",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Lignes = Json.Document(Binary.Decompress(Binary.FromText(\"TZBBTsQwDEWvEnU9RI7t2PGeE7AdzQJKRCtBB01nFhyp5+jFcEtRGymLvPgnzz6fm+d5ers+2m6exlCHcKvt47M5hUYUUgGMwoSalRbG6ihhxCJcCsofs+Q7Cu0sg58UI6SdUUmFKUU+ZJ8EicSz/3WXUzg3Lz/37quGfmi71+FjnpZK9XvjEmFb64tGUESioamQ2WoDwEQcUQ8MVTJKlLwzAkreRUyHbBJSzVEZkATSJlO/b/1Yw3sdw3i93fs6rj7FZ2HeIWRV23yyoiC6D1nh7R9hAQP3OTBLBYtPNu8MRQkY3WdnGRGSuY/L5MXn8gs=\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Source = Table.FromRows(Lignes, {\"Rythme\", \"Sorties\", \"Bas\", \"Médian\", \"Haut\", \"Stress\", \"Bascule\"}),",
+                "    Types = Table.TransformColumnTypes(Source, {{\"Rythme\", type text}, {\"Sorties\", type number}, {\"Bas\", type number}, {\"Médian\", type number}, {\"Haut\", type number}, {\"Stress\", type number}, {\"Bascule\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Calendrier",
+        "columns": [
+          {
+            "name": "Série",
+            "dataType": "string",
+            "sourceColumn": "Série",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Méthode",
+            "dataType": "string",
+            "sourceColumn": "Méthode",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Fin 2026",
+            "dataType": "double",
+            "sourceColumn": "Fin 2026",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Début 2027",
+            "dataType": "double",
+            "sourceColumn": "Début 2027",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Fin 2027",
+            "dataType": "double",
+            "sourceColumn": "Fin 2027",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Campagne",
+            "dataType": "double",
+            "sourceColumn": "Campagne",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Année",
+            "dataType": "double",
+            "sourceColumn": "Année",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Variation",
+            "dataType": "double",
+            "sourceColumn": "Variation",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Août–déc. 26 hl",
+            "expression": "SELECTEDVALUE(Calendrier[Fin 2026])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Janv.–juil. 27 hl",
+            "expression": "SELECTEDVALUE(Calendrier[Début 2027])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Août–déc. 27 hl",
+            "expression": "SELECTEDVALUE(Calendrier[Fin 2027])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Campagne 26/27 hl",
+            "expression": "SELECTEDVALUE(Calendrier[Campagne])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Année 2027 hl",
+            "expression": "SELECTEDVALUE(Calendrier[Année])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Sur 2026 estimé",
+            "expression": "DIVIDE(SELECTEDVALUE(Calendrier[Variation]),100)",
+            "formatString": "0.00%;-0.00%;0.00%"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Calendrier",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Lignes = Json.Document(Binary.Decompress(Binary.FromText(\"hVTLbhNBEPyVlc9Ja/o13X3MEYlwCNyiHAzewErxLngdJL6Kj+DHaO9YEZisGMmSXSpPV1dXz/395sN03D5trrrN22Get5/7brvbDcfh8QSRuBhWwKoVi58gcWUnhSrVCHmFZcyuguBIzIQr0HWBYOVacfNw1b0i5TB9fJ6P/VJEkREF3FCzXpNSidFBpERWXmEZmwozMJIW0RUopTiautqKlHk7zt3X4VOrYhpWQGr1GqVpCRatEFlV1FdYJjWEDASVUXwFSi0cqoXoQsvt9KMfx9TyfOi4S0FLmexGiKAux06Q5kVeGaKdFZYlh7yeoboCUbZUPT8XWt5tf/18TFeGeRrHoT+0jqs6E5R2Fl8iR5TZ+AN6hWWpN537D1Refvwt5W7Y5YC+bA/7aRy+PffnflkKgVfMWs2VkpnVUzZKGr5A5KehEYhJJqhZYOFFDYyJamkJ8ghCg+SyyxJ5zrCHk18G9/3N3Zvbm7YUOUAJUAnnssxA8u6MJWCkImt5lZLTKHmbp9qFZUQhhcGEc5maF+jqJMA1ec2La8qbOVW/rqAbxmN/+N6Px2Eam+kZMFEwzOC32pLN51eIDGCYNFbJWWdzxTXiZVcim6/OJ7MaJEhVoZiX/PMiB6EqF8trLuRM+33f7fq5e2qLNJ9fjFw8B1PO+Mf5XRGUNDl3Os4L9C8rpxoY+dSgelVbgZZ3pYRjqnn4DQ==\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Source = Table.FromRows(Lignes, {\"Série\", \"Méthode\", \"Fin 2026\", \"Début 2027\", \"Fin 2027\", \"Campagne\", \"Année\", \"Variation\"}),",
+                "    Types = Table.TransformColumnTypes(Source, {{\"Série\", type text}, {\"Méthode\", type text}, {\"Fin 2026\", type number}, {\"Début 2027\", type number}, {\"Fin 2027\", type number}, {\"Campagne\", type number}, {\"Année\", type number}, {\"Variation\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "TestsAnnuels",
+        "columns": [
+          {
+            "name": "Méthode",
+            "dataType": "string",
+            "sourceColumn": "Méthode",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MAE",
+            "dataType": "double",
+            "sourceColumn": "MAE",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Biais",
+            "dataType": "double",
+            "sourceColumn": "Biais",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "WAPE",
+            "dataType": "double",
+            "sourceColumn": "WAPE",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Excès",
+            "dataType": "double",
+            "sourceColumn": "Excès",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Erreur moyenne absolue hl",
+            "expression": "SELECTEDVALUE(TestsAnnuels[MAE])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Biais civil hl",
+            "expression": "SELECTEDVALUE(TestsAnnuels[Biais])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "WAPE civil",
+            "expression": "DIVIDE(SELECTEDVALUE(TestsAnnuels[WAPE]),100)",
+            "formatString": "0.00%;-0.00%;0.00%"
+          },
+          {
+            "name": "Surestimations sur 4",
+            "expression": "SELECTEDVALUE(TestsAnnuels[Excès])",
+            "formatString": "#,0;-#,0;0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "TestsAnnuels",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Lignes = Json.Document(Binary.Decompress(Binary.FromText(\"bZJNThwxEIWv0po1surXVV6yjBRYwBKxaJgmscS4k+4ZpJwqh+BiuO2RmCh4ZT2XPr/37IeH3fe8ruOPaRj3+3zML7urYRfJiT0QYmSBTWFQEwygpNFsUyxUQcn68e7xavhELfPTaT1ObYwRyAMmcVLeFHKnpCESgANuSgp1izHGL1DrWNbhV35utkxVqd3L5JsiVQEMKWKK2lgemESjpAvWzfxnKqWyTsvAQwVuZ2rGZoHbkq8VC4hi7v2uDrsd3/++VFt5nUvJ09KMMUbkYArbaiwCSRboU6l9OSORXBi7y/sa8ee4HOaSf59aYeqQRALUkA5yVqqf4MnINZ19qRuny5D313ffbq5bBcrRPCTRZD0Hq23+auVK2MIgBMWkQvE/xJDLcVrepnLMc2k8QOE676jQ55VcGIOSJAHrT+imBv/8hvv5cJiG/bQOr/0x13NXEGOAxIki9r9FCLz5JexfpHZlkWvAM+3xAw==\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Source = Table.FromRows(Lignes, {\"Méthode\", \"MAE\", \"Biais\", \"WAPE\", \"Excès\"}),",
+                "    Types = Table.TransformColumnTypes(Source, {{\"Méthode\", type text}, {\"MAE\", type number}, {\"Biais\", type number}, {\"WAPE\", type number}, {\"Excès\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Conjoncture",
+        "columns": [
+          {
+            "name": "Année",
+            "dataType": "string",
+            "sourceColumn": "Année",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Taux",
+            "dataType": "double",
+            "sourceColumn": "Taux",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Base",
+            "dataType": "double",
+            "sourceColumn": "Base",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Lissé",
+            "dataType": "double",
+            "sourceColumn": "Lissé",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Test",
+            "dataType": "double",
+            "sourceColumn": "Test",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Résultat",
+            "dataType": "double",
+            "sourceColumn": "Résultat",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Même période N−1 hl",
+            "expression": "SELECTEDVALUE(Conjoncture[Base])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Estimation lissée hl",
+            "expression": "SELECTEDVALUE(Conjoncture[Lissé])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Test bassin hl",
+            "expression": "SELECTEDVALUE(Conjoncture[Test])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Volume observé hl",
+            "expression": "SELECTEDVALUE(Conjoncture[Résultat])",
+            "formatString": "#,0;-#,0;0"
+          },
+          {
+            "name": "Bassin sur douze mois",
+            "expression": "DIVIDE(SELECTEDVALUE(Conjoncture[Taux]),100)",
+            "formatString": "0.00%;-0.00%;0.00%"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Conjoncture",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Lignes = Json.Document(Binary.Decompress(Binary.FromText(\"bZBJbgMxDAS/YszZIbg2ybcY8wMjN//fWpwcJtFJKrRUTT0eh7Lacb8dX0oVmQieJ22UcBHvtZEl3ClbTFALVZkWyD1bTSaykY7W34vn/bYcvhxOIxms/F90PYhsdjKW4B8HIMXkKlDpheBRo8nVEZ85xAfdda7RiSKLPcgh3G0bVavOD0BE7otjO4b748BygFKN89PwEp3Iy1NAghiWnbI20x7ltAtT+/16Ps/zDQ==\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Source = Table.FromRows(Lignes, {\"Année\", \"Taux\", \"Base\", \"Lissé\", \"Test\", \"Résultat\"}),",
+                "    Types = Table.TransformColumnTypes(Source, {{\"Année\", type text}, {\"Taux\", type number}, {\"Base\", type number}, {\"Lissé\", type number}, {\"Test\", type number}, {\"Résultat\", type number}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Bilan\", \"Stock\", \"Faugeres\", \"Scores\", \"Projection\", \"Produits\", \"Marche\", \"Pression\", \"Erreurs\", \"Corrections\", \"Alertes\", \"Sensibilite\", \"Juillet\", \"Seuils\", \"Calendrier\", \"TestsAnnuels\", \"Conjoncture\"]"
+      }
+    ]
+  }
+}

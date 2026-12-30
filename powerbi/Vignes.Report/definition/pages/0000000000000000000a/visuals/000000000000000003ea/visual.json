@@ -1,0 +1,154 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "000000000000000003ea",
+  "position": {
+    "x": 18,
+    "y": 190,
+    "z": 2,
+    "width": 1242,
+    "height": 252,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Calendrier"
+                    }
+                  },
+                  "Property": "Méthode"
+                }
+              },
+              "queryRef": "Calendrier.Méthode",
+              "nativeQueryRef": "Méthode"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Calendrier"
+                    }
+                  },
+                  "Property": "Août–déc. 26 hl"
+                }
+              },
+              "queryRef": "Calendrier.Août–déc. 26 hl",
+              "nativeQueryRef": "Août–déc. 26 hl"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Calendrier"
+                    }
+                  },
+                  "Property": "Janv.–juil. 27 hl"
+                }
+              },
+              "queryRef": "Calendrier.Janv.–juil. 27 hl",
+              "nativeQueryRef": "Janv.–juil. 27 hl"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Calendrier"
+                    }
+                  },
+                  "Property": "Août–déc. 27 hl"
+                }
+              },
+              "queryRef": "Calendrier.Août–déc. 27 hl",
+              "nativeQueryRef": "Août–déc. 27 hl"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Calendrier"
+                    }
+                  },
+                  "Property": "Campagne 26/27 hl"
+                }
+              },
+              "queryRef": "Calendrier.Campagne 26/27 hl",
+              "nativeQueryRef": "Campagne 26/27 hl"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Calendrier"
+                    }
+                  },
+                  "Property": "Année 2027 hl"
+                }
+              },
+              "queryRef": "Calendrier.Année 2027 hl",
+              "nativeQueryRef": "Année 2027 hl"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Calendrier"
+                    }
+                  },
+                  "Property": "Sur 2026 estimé"
+                }
+              },
+              "queryRef": "Calendrier.Sur 2026 estimé",
+              "nativeQueryRef": "Sur 2026 estimé"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'AOP et IGP • les deux calendriers ont sept mois en commun • sorties observées jusqu’en juillet 2026'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#77213E'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

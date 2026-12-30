@@ -1,0 +1,51 @@
+serie,horizon,modele,rang_moyen,premier,bat_naif
+AOP,6,Lissage additif,4.6727273,8,29
+AOP,6,Lissage robuste,4.5454545,1,31
+AOP,6,Lissage sans pic,3.5454545,6,34
+AOP,6,Moyenne sur 3 ans,6.2000000,3,13
+AOP,6,Naïf saisonnier,4.7090909,9,0
+AOP,6,Ridge harmonique,4.6727273,10,27
+AOP,6,SARIMA,4.5454545,4,30
+AOP,6,SARIMA intervention,3.1090909,14,40
+AOP,12,Lissage additif,4.1632653,6,27
+AOP,12,Lissage robuste,4.0408163,3,30
+AOP,12,Lissage sans pic,3.4489796,3,31
+AOP,12,Moyenne sur 3 ans,6.6734694,2,9
+AOP,12,Naïf saisonnier,4.5306122,7,0
+AOP,12,Ridge harmonique,5.9387755,3,13
+AOP,12,SARIMA,3.8367347,7,32
+AOP,12,SARIMA intervention,3.3673469,18,31
+IGP,6,Lissage additif,4.6363636,3,32
+IGP,6,Lissage robuste,3.9818182,6,33
+IGP,6,Lissage sans pic,3.6000000,6,38
+IGP,6,Moyenne sur 3 ans,5.0000000,14,36
+IGP,6,Naïf saisonnier,5.3818182,5,0
+IGP,6,Ridge harmonique,5.2000000,3,34
+IGP,6,SARIMA,4.4545455,8,32
+IGP,6,SARIMA intervention,3.7454545,10,36
+IGP,12,Lissage additif,4.4693878,1,32
+IGP,12,Lissage robuste,3.6938776,16,32
+IGP,12,Lissage sans pic,4.1428571,3,32
+IGP,12,Moyenne sur 3 ans,4.4693878,17,30
+IGP,12,Naïf saisonnier,5.3469388,2,0
+IGP,12,Ridge harmonique,4.7346939,3,29
+IGP,12,SARIMA,4.3673469,3,30
+IGP,12,SARIMA intervention,4.7755102,4,28
+Total,6,Lissage additif,5.5454545,1,33
+Total,6,Lissage robuste,3.8000000,9,39
+Total,6,Lissage sans pic,3.7818182,11,40
+Total,6,Moyenne sur 3 ans,6.1454545,10,30
+Total,6,Naïf saisonnier,6.0545455,5,0
+Total,6,Ridge harmonique,5.6545455,5,31
+Total,6,SARIMA,5.2000000,6,31
+Total,6,SARIMA intervention,3.9454545,7,40
+Total,6,Somme des lissages,4.8727273,1,34
+Total,12,Lissage additif,5.1632653,2,33
+Total,12,Lissage robuste,3.5306122,12,37
+Total,12,Lissage sans pic,4.3673469,2,34
+Total,12,Moyenne sur 3 ans,6.0612245,9,19
+Total,12,Naïf saisonnier,5.8775510,4,0
+Total,12,Ridge harmonique,5.4285714,7,24
+Total,12,SARIMA,5.0204082,6,29
+Total,12,SARIMA intervention,4.8367347,7,30
+Total,12,Somme des lissages,4.7142857,0,33

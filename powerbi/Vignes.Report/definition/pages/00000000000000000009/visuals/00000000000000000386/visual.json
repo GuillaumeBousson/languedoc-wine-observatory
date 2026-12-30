@@ -1,0 +1,154 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "00000000000000000386",
+  "position": {
+    "x": 18,
+    "y": 363,
+    "z": 2,
+    "width": 1242,
+    "height": 340,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Seuils"
+                    }
+                  },
+                  "Property": "Rythme"
+                }
+              },
+              "queryRef": "Seuils.Rythme",
+              "nativeQueryRef": "Rythme"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Seuils"
+                    }
+                  },
+                  "Property": "Sorties hl simulées"
+                }
+              },
+              "queryRef": "Seuils.Sorties hl simulées",
+              "nativeQueryRef": "Sorties hl simulées"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Seuils"
+                    }
+                  },
+                  "Property": "Stock bas hl"
+                }
+              },
+              "queryRef": "Seuils.Stock bas hl",
+              "nativeQueryRef": "Stock bas hl"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Seuils"
+                    }
+                  },
+                  "Property": "Stock médian hl"
+                }
+              },
+              "queryRef": "Seuils.Stock médian hl",
+              "nativeQueryRef": "Stock médian hl"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Seuils"
+                    }
+                  },
+                  "Property": "Stock haut hl"
+                }
+              },
+              "queryRef": "Seuils.Stock haut hl",
+              "nativeQueryRef": "Stock haut hl"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Seuils"
+                    }
+                  },
+                  "Property": "Test écart nul hl"
+                }
+              },
+              "queryRef": "Seuils.Test écart nul hl",
+              "nativeQueryRef": "Test écart nul hl"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Seuils"
+                    }
+                  },
+                  "Property": "Écart de stabilité hl"
+                }
+              },
+              "queryRef": "Seuils.Écart de stabilité hl",
+              "nativeQueryRef": "Écart de stabilité hl"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Production IG médiane • trois écarts historiques et test séparé à zéro • stock initial de 3 195 062 hl'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#77213E'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

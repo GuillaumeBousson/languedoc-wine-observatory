@@ -1,0 +1,45 @@
+produit,code,famille,couleur,source,annee,libelle,stock_hl,fichier,ligne
+Faugères,1B515,AOP,Blanc,PER,2023,Faugères blanc,1375.70000000,produits_2023.xlsx,1271
+Faugères,1B515,AOP,Blanc,PER,2024,Faugères blanc,1573.39000000,produits_2024.xlsx,1279
+Faugères,1B515,AOP,Blanc,PER,2025,Faugères blanc,1786.21000000,produits_2025.xlsx,1261
+Faugères,1B515,AOP,Blanc,PER,2026,Faugères blanc,1483.25000000,produits_2026.xlsx,1264
+Faugères,1R515,AOP,Rouge,PER,2023,Faugères rouge,67223.16000000,produits_2023.xlsx,2285
+Faugères,1R515,AOP,Rouge,PER,2024,Faugères rouge,61257.84000000,produits_2024.xlsx,2291
+Faugères,1R515,AOP,Rouge,PER,2025,Faugères rouge,68591.32000000,produits_2025.xlsx,2277
+Faugères,1R515,AOP,Rouge,PER,2026,Faugères rouge,61080.39000000,produits_2026.xlsx,2284
+Faugères,1S515,AOP,Rosé,PER,2023,Faugères rosé,3036.89000000,produits_2023.xlsx,2553
+Faugères,1S515,AOP,Rosé,PER,2024,Faugères rosé,3800.00000000,produits_2024.xlsx,2568
+Faugères,1S515,AOP,Rosé,PER,2025,Faugères rosé,3483.00000000,produits_2025.xlsx,2554
+Faugères,1S515,AOP,Rosé,PER,2026,Faugères rosé,3389.76000000,produits_2026.xlsx,2559
+Vallée du Paradis,3B925,IGP,Blanc,PER,2023,VALLEE DU PARADIS BLANC,385.59000000,produits_2023.xlsx,3026
+Vallée du Paradis,3B925,IGP,Blanc,PER,2024,VALLEE DU PARADIS BLANC,248.69000000,produits_2024.xlsx,3051
+Vallée du Paradis,3B925,IGP,Blanc,PER,2025,VALLEE DU PARADIS BLANC,502.46000000,produits_2025.xlsx,3048
+Vallée du Paradis,3B925,IGP,Blanc,PER,2026,VALLEE DU PARADIS BLANC,495.85000000,produits_2026.xlsx,3024
+Vallée du Paradis,3R925,IGP,Rouge,PER,2023,VALLEE DU PARADIS ROUGE,3764.66000000,produits_2023.xlsx,3428
+Vallée du Paradis,3R925,IGP,Rouge,PER,2024,VALLEE DU PARADIS ROUGE,3297.57000000,produits_2024.xlsx,3464
+Vallée du Paradis,3R925,IGP,Rouge,PER,2025,VALLEE DU PARADIS ROUGE,1528.89000000,produits_2025.xlsx,3456
+Vallée du Paradis,3R925,IGP,Rouge,PER,2026,VALLEE DU PARADIS ROUGE,1423.04000000,produits_2026.xlsx,3407
+Vallée du Paradis,3S925,IGP,Rosé,PER,2023,VALLEE DU PARADIS ROSE,170.25000000,produits_2023.xlsx,3685
+Vallée du Paradis,3S925,IGP,Rosé,PER,2024,VALLEE DU PARADIS ROSE,728.84000000,produits_2024.xlsx,3736
+Vallée du Paradis,3S925,IGP,Rosé,PER,2025,VALLEE DU PARADIS ROSE,433.35000000,produits_2025.xlsx,3714
+Vallée du Paradis,3S925,IGP,Rosé,PER,2026,VALLEE DU PARADIS ROSE,716.85000000,produits_2026.xlsx,3652
+Pays Cathare,3B964,IGP,Blanc,PER,2023,LE PAYS CATHARE BLANC,143.08000000,produits_2023.xlsx,3051
+Pays Cathare,3B964,IGP,Blanc,PER,2024,LE PAYS CATHARE BLANC,163.89000000,produits_2024.xlsx,3074
+Pays Cathare,3B964,IGP,Blanc,PER,2025,LE PAYS CATHARE BLANC,44.30000000,produits_2025.xlsx,3070
+Pays Cathare,3B964,IGP,Blanc,PER,2026,LE PAYS CATHARE BLANC,23.91000000,produits_2026.xlsx,3045
+Pays Cathare,3R964,IGP,Rouge,PER,2023,LE PAYS CATHARE ROUGE,1257.81000000,produits_2023.xlsx,3450
+Pays Cathare,3R964,IGP,Rouge,PER,2024,LE PAYS CATHARE ROUGE,1548.72000000,produits_2024.xlsx,3491
+Pays Cathare,3R964,IGP,Rouge,PER,2025,LE PAYS CATHARE ROUGE,1540.96000000,produits_2025.xlsx,3485
+Pays Cathare,3R964,IGP,Rouge,PER,2026,LE PAYS CATHARE ROUGE,1963.09000000,produits_2026.xlsx,3435
+Pays Cathare,3S964,IGP,Rosé,PER,2023,LE PAYS CATHARE ROSE,,produits_2023.xlsx,3702
+Pays Cathare,3S964,IGP,Rosé,PER,2024,LE PAYS CATHARE ROSE,28.00000000,produits_2024.xlsx,3754
+Pays Cathare,3S964,IGP,Rosé,PER,2025,LE PAYS CATHARE ROSE,38.83000000,produits_2025.xlsx,3733
+Pays Cathare,3S964,IGP,Rosé,PER,2026,LE PAYS CATHARE ROSE,33.18000000,produits_2026.xlsx,3672
+Picpoul de Pinet,1B512,AOP,Blanc,PER,2023,Picpoul de Pinet,29449.78000000,produits_2023.xlsx,1270
+Picpoul de Pinet,1B512,AOP,Blanc,PER,2024,Picpoul de Pinet,35858.43000000,produits_2024.xlsx,1278
+Picpoul de Pinet,1B512,AOP,Blanc,PER,2025,Picpoul de Pinet,42247.90000000,produits_2025.xlsx,1260
+Picpoul de Pinet,1B512,AOP,Blanc,PER,2026,Picpoul de Pinet,43468.38000000,produits_2026.xlsx,1263
+Muscat de Lunel,1B182N,AOP,Blanc,PER,2023,Muscat de Lunel,,produits_2023.xlsx,539
+Muscat de Lunel,1B182N,AOP,Blanc,PER,2024,Muscat de Lunel,3522.76000000,produits_2024.xlsx,539
+Muscat de Lunel,1B182N,AOP,Blanc,PER,2025,Muscat de Lunel,3012.72000000,produits_2025.xlsx,527
+Muscat de Lunel,1B182N,AOP,Blanc,PER,2026,Muscat de Lunel,,produits_2026.xlsx,522

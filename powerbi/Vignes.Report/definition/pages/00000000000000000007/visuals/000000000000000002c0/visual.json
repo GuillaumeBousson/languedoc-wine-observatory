@@ -1,0 +1,168 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "000000000000000002c0",
+  "position": {
+    "x": 18,
+    "y": 225,
+    "z": 4,
+    "width": 1242,
+    "height": 474,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pression"
+                    }
+                  },
+                  "Property": "Scénario"
+                }
+              },
+              "queryRef": "Pression.Scénario",
+              "nativeQueryRef": "Scénario"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pression"
+                    }
+                  },
+                  "Property": "Offre"
+                }
+              },
+              "queryRef": "Pression.Offre",
+              "nativeQueryRef": "Offre"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pression"
+                    }
+                  },
+                  "Property": "Résiduel"
+                }
+              },
+              "queryRef": "Pression.Résiduel",
+              "nativeQueryRef": "Résiduel"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pression"
+                    }
+                  },
+                  "Property": "Production IG hl"
+                }
+              },
+              "queryRef": "Pression.Production IG hl",
+              "nativeQueryRef": "Production IG hl"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pression"
+                    }
+                  },
+                  "Property": "Écart comptable hl"
+                }
+              },
+              "queryRef": "Pression.Écart comptable hl",
+              "nativeQueryRef": "Écart comptable hl"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pression"
+                    }
+                  },
+                  "Property": "Sorties simulées hl"
+                }
+              },
+              "queryRef": "Pression.Sorties simulées hl",
+              "nativeQueryRef": "Sorties simulées hl"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pression"
+                    }
+                  },
+                  "Property": "Solde hl"
+                }
+              },
+              "queryRef": "Pression.Solde hl",
+              "nativeQueryRef": "Solde hl"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pression"
+                    }
+                  },
+                  "Property": "Variation stock hl"
+                }
+              },
+              "queryRef": "Pression.Variation stock hl",
+              "nativeQueryRef": "Variation stock hl"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Aude et Hérault • solde indicatif en hl, hors prévision officielle'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#77213E'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

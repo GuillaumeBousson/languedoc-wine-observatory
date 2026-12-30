@@ -1,0 +1,301 @@
+serie,modele,pas,count,mean
+AOP,Lissage additif,1,35,0.6857143
+AOP,Lissage additif,2,34,0.7058824
+AOP,Lissage additif,3,33,0.7272727
+AOP,Lissage additif,4,32,0.7187500
+AOP,Lissage additif,5,31,0.7096774
+AOP,Lissage additif,6,30,0.7333333
+AOP,Lissage additif,7,28,0.7142857
+AOP,Lissage additif,8,26,0.6538462
+AOP,Lissage additif,9,24,0.8333333
+AOP,Lissage additif,10,22,0.8181818
+AOP,Lissage additif,11,20,0.8500000
+AOP,Lissage additif,12,18,0.8888889
+AOP,Lissage robuste,1,35,0.6857143
+AOP,Lissage robuste,2,34,0.7058824
+AOP,Lissage robuste,3,33,0.7272727
+AOP,Lissage robuste,4,32,0.7500000
+AOP,Lissage robuste,5,31,0.7096774
+AOP,Lissage robuste,6,30,0.7333333
+AOP,Lissage robuste,7,28,0.7142857
+AOP,Lissage robuste,8,26,0.6538462
+AOP,Lissage robuste,9,24,0.7916667
+AOP,Lissage robuste,10,22,0.7727273
+AOP,Lissage robuste,11,20,0.7000000
+AOP,Lissage robuste,12,18,0.8333333
+AOP,Lissage sans pic,1,35,0.7428571
+AOP,Lissage sans pic,2,34,0.8235294
+AOP,Lissage sans pic,3,33,0.6969697
+AOP,Lissage sans pic,4,32,0.7187500
+AOP,Lissage sans pic,5,31,0.7096774
+AOP,Lissage sans pic,6,30,0.6333333
+AOP,Lissage sans pic,7,28,0.6785714
+AOP,Lissage sans pic,8,26,0.6153846
+AOP,Lissage sans pic,9,24,0.6250000
+AOP,Lissage sans pic,10,22,0.7272727
+AOP,Lissage sans pic,11,20,0.7500000
+AOP,Lissage sans pic,12,18,0.8333333
+AOP,Moyenne sur 3 ans,1,35,0.8000000
+AOP,Moyenne sur 3 ans,2,34,0.7647059
+AOP,Moyenne sur 3 ans,3,33,0.8484848
+AOP,Moyenne sur 3 ans,4,32,0.9062500
+AOP,Moyenne sur 3 ans,5,31,0.9354839
+AOP,Moyenne sur 3 ans,6,30,0.9000000
+AOP,Moyenne sur 3 ans,7,28,0.8571429
+AOP,Moyenne sur 3 ans,8,26,0.8461538
+AOP,Moyenne sur 3 ans,9,24,0.8750000
+AOP,Moyenne sur 3 ans,10,22,0.8636364
+AOP,Moyenne sur 3 ans,11,20,0.8000000
+AOP,Moyenne sur 3 ans,12,18,0.8888889
+AOP,Naïf saisonnier,1,35,0.7142857
+AOP,Naïf saisonnier,2,34,0.6764706
+AOP,Naïf saisonnier,3,33,0.6969697
+AOP,Naïf saisonnier,4,32,0.6875000
+AOP,Naïf saisonnier,5,31,0.7096774
+AOP,Naïf saisonnier,6,30,0.6666667
+AOP,Naïf saisonnier,7,28,0.6785714
+AOP,Naïf saisonnier,8,26,0.6923077
+AOP,Naïf saisonnier,9,24,0.7083333
+AOP,Naïf saisonnier,10,22,0.7272727
+AOP,Naïf saisonnier,11,20,0.7500000
+AOP,Naïf saisonnier,12,18,0.7222222
+AOP,Ridge harmonique,1,35,0.7428571
+AOP,Ridge harmonique,2,34,0.6764706
+AOP,Ridge harmonique,3,33,0.6363636
+AOP,Ridge harmonique,4,32,0.6875000
+AOP,Ridge harmonique,5,31,0.6774194
+AOP,Ridge harmonique,6,30,0.6333333
+AOP,Ridge harmonique,7,28,0.5714286
+AOP,Ridge harmonique,8,26,0.6153846
+AOP,Ridge harmonique,9,24,0.5416667
+AOP,Ridge harmonique,10,22,0.6363636
+AOP,Ridge harmonique,11,20,0.6000000
+AOP,Ridge harmonique,12,18,0.5555556
+AOP,SARIMA,1,35,0.7428571
+AOP,SARIMA,2,34,0.7352941
+AOP,SARIMA,3,33,0.7272727
+AOP,SARIMA,4,32,0.7500000
+AOP,SARIMA,5,31,0.7741935
+AOP,SARIMA,6,30,0.7333333
+AOP,SARIMA,7,28,0.7500000
+AOP,SARIMA,8,26,0.7307692
+AOP,SARIMA,9,24,0.8750000
+AOP,SARIMA,10,22,0.9545455
+AOP,SARIMA,11,20,0.9000000
+AOP,SARIMA,12,18,0.8888889
+AOP,SARIMA intervention,1,35,0.8285714
+AOP,SARIMA intervention,2,34,0.7941176
+AOP,SARIMA intervention,3,33,0.7575758
+AOP,SARIMA intervention,4,32,0.8125000
+AOP,SARIMA intervention,5,31,0.8387097
+AOP,SARIMA intervention,6,30,0.8333333
+AOP,SARIMA intervention,7,28,0.7500000
+AOP,SARIMA intervention,8,26,0.6538462
+AOP,SARIMA intervention,9,24,0.8750000
+AOP,SARIMA intervention,10,22,0.7727273
+AOP,SARIMA intervention,11,20,0.8000000
+AOP,SARIMA intervention,12,18,0.8333333
+IGP,Lissage additif,1,35,0.7714286
+IGP,Lissage additif,2,34,0.7647059
+IGP,Lissage additif,3,33,0.8181818
+IGP,Lissage additif,4,32,0.7812500
+IGP,Lissage additif,5,31,0.8387097
+IGP,Lissage additif,6,30,0.8333333
+IGP,Lissage additif,7,28,0.8571429
+IGP,Lissage additif,8,26,0.8846154
+IGP,Lissage additif,9,24,0.9166667
+IGP,Lissage additif,10,22,0.7272727
+IGP,Lissage additif,11,20,0.8000000
+IGP,Lissage additif,12,18,0.7777778
+IGP,Lissage robuste,1,35,0.7428571
+IGP,Lissage robuste,2,34,0.7941176
+IGP,Lissage robuste,3,33,0.7878788
+IGP,Lissage robuste,4,32,0.7812500
+IGP,Lissage robuste,5,31,0.7419355
+IGP,Lissage robuste,6,30,0.8000000
+IGP,Lissage robuste,7,28,0.7500000
+IGP,Lissage robuste,8,26,0.8076923
+IGP,Lissage robuste,9,24,0.8750000
+IGP,Lissage robuste,10,22,0.7727273
+IGP,Lissage robuste,11,20,0.8000000
+IGP,Lissage robuste,12,18,0.7777778
+IGP,Lissage sans pic,1,35,0.6571429
+IGP,Lissage sans pic,2,34,0.7058824
+IGP,Lissage sans pic,3,33,0.7878788
+IGP,Lissage sans pic,4,32,0.8437500
+IGP,Lissage sans pic,5,31,0.8387097
+IGP,Lissage sans pic,6,30,0.8666667
+IGP,Lissage sans pic,7,28,0.8928571
+IGP,Lissage sans pic,8,26,0.7692308
+IGP,Lissage sans pic,9,24,0.7916667
+IGP,Lissage sans pic,10,22,0.7272727
+IGP,Lissage sans pic,11,20,0.7500000
+IGP,Lissage sans pic,12,18,0.7222222
+IGP,Moyenne sur 3 ans,1,35,0.8000000
+IGP,Moyenne sur 3 ans,2,34,0.7941176
+IGP,Moyenne sur 3 ans,3,33,0.7878788
+IGP,Moyenne sur 3 ans,4,32,0.8125000
+IGP,Moyenne sur 3 ans,5,31,0.8387097
+IGP,Moyenne sur 3 ans,6,30,0.8333333
+IGP,Moyenne sur 3 ans,7,28,0.8571429
+IGP,Moyenne sur 3 ans,8,26,0.8846154
+IGP,Moyenne sur 3 ans,9,24,0.9166667
+IGP,Moyenne sur 3 ans,10,22,0.8636364
+IGP,Moyenne sur 3 ans,11,20,0.9000000
+IGP,Moyenne sur 3 ans,12,18,0.8333333
+IGP,Naïf saisonnier,1,35,0.7142857
+IGP,Naïf saisonnier,2,34,0.7352941
+IGP,Naïf saisonnier,3,33,0.7878788
+IGP,Naïf saisonnier,4,32,0.8437500
+IGP,Naïf saisonnier,5,31,0.8064516
+IGP,Naïf saisonnier,6,30,0.8000000
+IGP,Naïf saisonnier,7,28,0.8214286
+IGP,Naïf saisonnier,8,26,0.8461538
+IGP,Naïf saisonnier,9,24,0.7916667
+IGP,Naïf saisonnier,10,22,0.7727273
+IGP,Naïf saisonnier,11,20,0.8500000
+IGP,Naïf saisonnier,12,18,0.7222222
+IGP,Ridge harmonique,1,35,0.7714286
+IGP,Ridge harmonique,2,34,0.7647059
+IGP,Ridge harmonique,3,33,0.7878788
+IGP,Ridge harmonique,4,32,0.8125000
+IGP,Ridge harmonique,5,31,0.8064516
+IGP,Ridge harmonique,6,30,0.8666667
+IGP,Ridge harmonique,7,28,0.8571429
+IGP,Ridge harmonique,8,26,0.7692308
+IGP,Ridge harmonique,9,24,0.8333333
+IGP,Ridge harmonique,10,22,0.8636364
+IGP,Ridge harmonique,11,20,0.9000000
+IGP,Ridge harmonique,12,18,0.8333333
+IGP,SARIMA,1,35,0.8571429
+IGP,SARIMA,2,34,0.8235294
+IGP,SARIMA,3,33,0.8181818
+IGP,SARIMA,4,32,0.8750000
+IGP,SARIMA,5,31,0.8387097
+IGP,SARIMA,6,30,0.8666667
+IGP,SARIMA,7,28,0.8928571
+IGP,SARIMA,8,26,0.8461538
+IGP,SARIMA,9,24,0.9166667
+IGP,SARIMA,10,22,0.7727273
+IGP,SARIMA,11,20,0.8500000
+IGP,SARIMA,12,18,0.7777778
+IGP,SARIMA intervention,1,35,0.7714286
+IGP,SARIMA intervention,2,34,0.7352941
+IGP,SARIMA intervention,3,33,0.8181818
+IGP,SARIMA intervention,4,32,0.8437500
+IGP,SARIMA intervention,5,31,0.9032258
+IGP,SARIMA intervention,6,30,0.8666667
+IGP,SARIMA intervention,7,28,0.8928571
+IGP,SARIMA intervention,8,26,0.8461538
+IGP,SARIMA intervention,9,24,0.8750000
+IGP,SARIMA intervention,10,22,0.7727273
+IGP,SARIMA intervention,11,20,0.8500000
+IGP,SARIMA intervention,12,18,0.8333333
+Total,Lissage additif,1,35,0.7714286
+Total,Lissage additif,2,34,0.7941176
+Total,Lissage additif,3,33,0.7878788
+Total,Lissage additif,4,32,0.7812500
+Total,Lissage additif,5,31,0.8064516
+Total,Lissage additif,6,30,0.7666667
+Total,Lissage additif,7,28,0.7857143
+Total,Lissage additif,8,26,0.8846154
+Total,Lissage additif,9,24,0.8750000
+Total,Lissage additif,10,22,0.7727273
+Total,Lissage additif,11,20,0.8000000
+Total,Lissage additif,12,18,0.7777778
+Total,Lissage robuste,1,35,0.7142857
+Total,Lissage robuste,2,34,0.7941176
+Total,Lissage robuste,3,33,0.7575758
+Total,Lissage robuste,4,32,0.7812500
+Total,Lissage robuste,5,31,0.7096774
+Total,Lissage robuste,6,30,0.8333333
+Total,Lissage robuste,7,28,0.7500000
+Total,Lissage robuste,8,26,0.6923077
+Total,Lissage robuste,9,24,0.8333333
+Total,Lissage robuste,10,22,0.7272727
+Total,Lissage robuste,11,20,0.8000000
+Total,Lissage robuste,12,18,0.7777778
+Total,Lissage sans pic,1,35,0.7714286
+Total,Lissage sans pic,2,34,0.7352941
+Total,Lissage sans pic,3,33,0.8181818
+Total,Lissage sans pic,4,32,0.8437500
+Total,Lissage sans pic,5,31,0.8064516
+Total,Lissage sans pic,6,30,0.8666667
+Total,Lissage sans pic,7,28,0.8571429
+Total,Lissage sans pic,8,26,0.6538462
+Total,Lissage sans pic,9,24,0.7083333
+Total,Lissage sans pic,10,22,0.6363636
+Total,Lissage sans pic,11,20,0.7500000
+Total,Lissage sans pic,12,18,0.7777778
+Total,Moyenne sur 3 ans,1,35,0.7714286
+Total,Moyenne sur 3 ans,2,34,0.7647059
+Total,Moyenne sur 3 ans,3,33,0.8181818
+Total,Moyenne sur 3 ans,4,32,0.8437500
+Total,Moyenne sur 3 ans,5,31,0.8387097
+Total,Moyenne sur 3 ans,6,30,0.8666667
+Total,Moyenne sur 3 ans,7,28,0.8928571
+Total,Moyenne sur 3 ans,8,26,0.8846154
+Total,Moyenne sur 3 ans,9,24,0.8750000
+Total,Moyenne sur 3 ans,10,22,0.9090909
+Total,Moyenne sur 3 ans,11,20,0.9000000
+Total,Moyenne sur 3 ans,12,18,0.8333333
+Total,Naïf saisonnier,1,35,0.7142857
+Total,Naïf saisonnier,2,34,0.7647059
+Total,Naïf saisonnier,3,33,0.8181818
+Total,Naïf saisonnier,4,32,0.8125000
+Total,Naïf saisonnier,5,31,0.8064516
+Total,Naïf saisonnier,6,30,0.7666667
+Total,Naïf saisonnier,7,28,0.8214286
+Total,Naïf saisonnier,8,26,0.8461538
+Total,Naïf saisonnier,9,24,0.8333333
+Total,Naïf saisonnier,10,22,0.7727273
+Total,Naïf saisonnier,11,20,0.8500000
+Total,Naïf saisonnier,12,18,0.7777778
+Total,Ridge harmonique,1,35,0.6857143
+Total,Ridge harmonique,2,34,0.7352941
+Total,Ridge harmonique,3,33,0.7272727
+Total,Ridge harmonique,4,32,0.7500000
+Total,Ridge harmonique,5,31,0.7741935
+Total,Ridge harmonique,6,30,0.8000000
+Total,Ridge harmonique,7,28,0.7857143
+Total,Ridge harmonique,8,26,0.8076923
+Total,Ridge harmonique,9,24,0.7916667
+Total,Ridge harmonique,10,22,0.8636364
+Total,Ridge harmonique,11,20,0.8500000
+Total,Ridge harmonique,12,18,0.7777778
+Total,SARIMA,1,35,0.8000000
+Total,SARIMA,2,34,0.8235294
+Total,SARIMA,3,33,0.7878788
+Total,SARIMA,4,32,0.8437500
+Total,SARIMA,5,31,0.7741935
+Total,SARIMA,6,30,0.8333333
+Total,SARIMA,7,28,0.8214286
+Total,SARIMA,8,26,0.8461538
+Total,SARIMA,9,24,0.8750000
+Total,SARIMA,10,22,0.7727273
+Total,SARIMA,11,20,0.8000000
+Total,SARIMA,12,18,0.7777778
+Total,SARIMA intervention,1,35,0.8000000
+Total,SARIMA intervention,2,34,0.7647059
+Total,SARIMA intervention,3,33,0.8484848
+Total,SARIMA intervention,4,32,0.8437500
+Total,SARIMA intervention,5,31,0.8064516
+Total,SARIMA intervention,6,30,0.8666667
+Total,SARIMA intervention,7,28,0.8571429
+Total,SARIMA intervention,8,26,0.6538462
+Total,SARIMA intervention,9,24,0.7500000
+Total,SARIMA intervention,10,22,0.6818182
+Total,SARIMA intervention,11,20,0.8000000
+Total,SARIMA intervention,12,18,0.7777778
+Total,Somme des lissages,1,35,0.7714286
+Total,Somme des lissages,2,34,0.7941176
+Total,Somme des lissages,3,33,0.7878788
+Total,Somme des lissages,4,32,0.7812500
+Total,Somme des lissages,5,31,0.8064516
+Total,Somme des lissages,6,30,0.7666667
+Total,Somme des lissages,7,28,0.7857143
+Total,Somme des lissages,8,26,0.8846154
+Total,Somme des lissages,9,24,0.8750000
+Total,Somme des lissages,10,22,0.7272727
+Total,Somme des lissages,11,20,0.8000000
+Total,Somme des lissages,12,18,0.7777778

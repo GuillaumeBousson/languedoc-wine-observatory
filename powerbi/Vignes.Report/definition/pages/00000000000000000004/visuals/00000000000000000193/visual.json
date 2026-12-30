@@ -1,0 +1,140 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "00000000000000000193",
+  "position": {
+    "x": 18,
+    "y": 280,
+    "z": 3,
+    "width": 1240,
+    "height": 420,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Alertes"
+                    }
+                  },
+                  "Property": "Mois"
+                }
+              },
+              "queryRef": "Alertes.Mois",
+              "nativeQueryRef": "Mois"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Alertes"
+                    }
+                  },
+                  "Property": "Département"
+                }
+              },
+              "queryRef": "Alertes.Département",
+              "nativeQueryRef": "Département"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Alertes"
+                    }
+                  },
+                  "Property": "Contrôle"
+                }
+              },
+              "queryRef": "Alertes.Contrôle",
+              "nativeQueryRef": "Contrôle"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Alertes"
+                    }
+                  },
+                  "Property": "Écart au total hl"
+                }
+              },
+              "queryRef": "Alertes.Écart au total hl",
+              "nativeQueryRef": "Écart au total hl"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Alertes"
+                    }
+                  },
+                  "Property": "Fichier"
+                }
+              },
+              "queryRef": "Alertes.Fichier",
+              "nativeQueryRef": "Fichier"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Alertes"
+                    }
+                  },
+                  "Property": "Ligne"
+                }
+              },
+              "queryRef": "Alertes.Ligne",
+              "nativeQueryRef": "Ligne"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Somme des postes moins total publié  •  Champ IG isolé par différence de cumuls'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#77213E'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

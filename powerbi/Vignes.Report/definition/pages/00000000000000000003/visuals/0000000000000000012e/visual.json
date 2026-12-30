@@ -1,0 +1,140 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "0000000000000000012e",
+  "position": {
+    "x": 18,
+    "y": 364,
+    "z": 2,
+    "width": 1240,
+    "height": 341,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Projection"
+                    }
+                  },
+                  "Property": "Série"
+                }
+              },
+              "queryRef": "Projection.Série",
+              "nativeQueryRef": "Série"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Projection"
+                    }
+                  },
+                  "Property": "Méthode"
+                }
+              },
+              "queryRef": "Projection.Méthode",
+              "nativeQueryRef": "Méthode"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Projection"
+                    }
+                  },
+                  "Property": "Mois"
+                }
+              },
+              "queryRef": "Projection.Mois",
+              "nativeQueryRef": "Mois"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Projection"
+                    }
+                  },
+                  "Property": "Cumul prévu hl"
+                }
+              },
+              "queryRef": "Projection.Cumul prévu hl",
+              "nativeQueryRef": "Cumul prévu hl"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Projection"
+                    }
+                  },
+                  "Property": "Borne basse"
+                }
+              },
+              "queryRef": "Projection.Borne basse",
+              "nativeQueryRef": "Borne basse"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Projection"
+                    }
+                  },
+                  "Property": "Borne haute"
+                }
+              },
+              "queryRef": "Projection.Borne haute",
+              "nativeQueryRef": "Borne haute"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Projections depuis juillet 2026  •  Plages historiques indicatives, en hl'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#77213E'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

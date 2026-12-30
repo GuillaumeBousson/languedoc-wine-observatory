@@ -1,0 +1,126 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "000000000000000003eb",
+  "position": {
+    "x": 18,
+    "y": 452,
+    "z": 3,
+    "width": 1242,
+    "height": 258,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "TestsAnnuels"
+                    }
+                  },
+                  "Property": "Méthode"
+                }
+              },
+              "queryRef": "TestsAnnuels.Méthode",
+              "nativeQueryRef": "Méthode"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "TestsAnnuels"
+                    }
+                  },
+                  "Property": "Erreur moyenne absolue hl"
+                }
+              },
+              "queryRef": "TestsAnnuels.Erreur moyenne absolue hl",
+              "nativeQueryRef": "Erreur moyenne absolue hl"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "TestsAnnuels"
+                    }
+                  },
+                  "Property": "Biais civil hl"
+                }
+              },
+              "queryRef": "TestsAnnuels.Biais civil hl",
+              "nativeQueryRef": "Biais civil hl"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "TestsAnnuels"
+                    }
+                  },
+                  "Property": "WAPE civil"
+                }
+              },
+              "queryRef": "TestsAnnuels.WAPE civil",
+              "nativeQueryRef": "WAPE civil"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "TestsAnnuels"
+                    }
+                  },
+                  "Property": "Surestimations sur 4"
+                }
+              },
+              "queryRef": "TestsAnnuels.Surestimations sur 4",
+              "nativeQueryRef": "Surestimations sur 4"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Prévisions annuelles • erreurs sur 2022 à 2025 avec données arrêtées au mois de juillet précédent'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#77213E'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

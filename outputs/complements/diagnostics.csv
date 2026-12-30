@@ -1,0 +1,5 @@
+modele,retard,Q,pvaleur
+Lissage additif,12,27.530691,0.002145
+Lissage additif,24,46.868250,0.001527
+SARIMA,12,23.813638,0.008111
+SARIMA,24,43.518600,0.004072

@@ -1,0 +1,426 @@
+serie,modele,origine,pas,fin,prevu_hl,observe_hl,phase,annee,mois
+AOP,Naïf saisonnier,2026-07-31,1,2026-08-31,97874.0000000,,Estimation 2026,2026,8
+AOP,Naïf saisonnier,2026-07-31,2,2026-09-30,90671.0000000,,Estimation 2026,2026,9
+AOP,Naïf saisonnier,2026-07-31,3,2026-10-31,80600.0000000,,Estimation 2026,2026,10
+AOP,Naïf saisonnier,2026-07-31,4,2026-11-30,86710.0000000,,Estimation 2026,2026,11
+AOP,Naïf saisonnier,2026-07-31,5,2026-12-31,83450.0000000,,Estimation 2026,2026,12
+AOP,Naïf saisonnier,2026-07-31,6,2027-01-31,104516.0000000,,Fin de campagne,2027,1
+AOP,Naïf saisonnier,2026-07-31,7,2027-02-28,89399.0000000,,Fin de campagne,2027,2
+AOP,Naïf saisonnier,2026-07-31,8,2027-03-31,106443.0000000,,Fin de campagne,2027,3
+AOP,Naïf saisonnier,2026-07-31,9,2027-04-30,104411.0000000,,Fin de campagne,2027,4
+AOP,Naïf saisonnier,2026-07-31,10,2027-05-31,97801.0000000,,Fin de campagne,2027,5
+AOP,Naïf saisonnier,2026-07-31,11,2027-06-30,141368.0000000,,Fin de campagne,2027,6
+AOP,Naïf saisonnier,2026-07-31,12,2027-07-31,138358.0000000,,Fin de campagne,2027,7
+AOP,Naïf saisonnier,2026-07-31,13,2027-08-31,97874.0000000,,Campagne suivante,2027,8
+AOP,Naïf saisonnier,2026-07-31,14,2027-09-30,90671.0000000,,Campagne suivante,2027,9
+AOP,Naïf saisonnier,2026-07-31,15,2027-10-31,80600.0000000,,Campagne suivante,2027,10
+AOP,Naïf saisonnier,2026-07-31,16,2027-11-30,86710.0000000,,Campagne suivante,2027,11
+AOP,Naïf saisonnier,2026-07-31,17,2027-12-31,83450.0000000,,Campagne suivante,2027,12
+AOP,Lissage additif,2026-07-31,1,2026-08-31,103642.7381630,,Estimation 2026,2026,8
+AOP,Lissage additif,2026-07-31,2,2026-09-30,81575.2804855,,Estimation 2026,2026,9
+AOP,Lissage additif,2026-07-31,3,2026-10-31,73215.6645372,,Estimation 2026,2026,10
+AOP,Lissage additif,2026-07-31,4,2026-11-30,88078.8604387,,Estimation 2026,2026,11
+AOP,Lissage additif,2026-07-31,5,2026-12-31,79037.3188563,,Estimation 2026,2026,12
+AOP,Lissage additif,2026-07-31,6,2027-01-31,102889.2642448,,Fin de campagne,2027,1
+AOP,Lissage additif,2026-07-31,7,2027-02-28,95964.3360913,,Fin de campagne,2027,2
+AOP,Lissage additif,2026-07-31,8,2027-03-31,110016.0884987,,Fin de campagne,2027,3
+AOP,Lissage additif,2026-07-31,9,2027-04-30,103931.6173748,,Fin de campagne,2027,4
+AOP,Lissage additif,2026-07-31,10,2027-05-31,106803.7641383,,Fin de campagne,2027,5
+AOP,Lissage additif,2026-07-31,11,2027-06-30,130202.1665561,,Fin de campagne,2027,6
+AOP,Lissage additif,2026-07-31,12,2027-07-31,142708.4927236,,Fin de campagne,2027,7
+AOP,Lissage additif,2026-07-31,13,2027-08-31,103642.7381630,,Campagne suivante,2027,8
+AOP,Lissage additif,2026-07-31,14,2027-09-30,81575.2804855,,Campagne suivante,2027,9
+AOP,Lissage additif,2026-07-31,15,2027-10-31,73215.6645372,,Campagne suivante,2027,10
+AOP,Lissage additif,2026-07-31,16,2027-11-30,88078.8604387,,Campagne suivante,2027,11
+AOP,Lissage additif,2026-07-31,17,2027-12-31,79037.3188563,,Campagne suivante,2027,12
+AOP,Moyenne sur 3 ans,2026-07-31,1,2026-08-31,104776.0000000,,Estimation 2026,2026,8
+AOP,Moyenne sur 3 ans,2026-07-31,2,2026-09-30,88753.0000000,,Estimation 2026,2026,9
+AOP,Moyenne sur 3 ans,2026-07-31,3,2026-10-31,85056.6666667,,Estimation 2026,2026,10
+AOP,Moyenne sur 3 ans,2026-07-31,4,2026-11-30,103427.3333333,,Estimation 2026,2026,11
+AOP,Moyenne sur 3 ans,2026-07-31,5,2026-12-31,98655.0000000,,Estimation 2026,2026,12
+AOP,Moyenne sur 3 ans,2026-07-31,6,2027-01-31,114387.6666667,,Fin de campagne,2027,1
+AOP,Moyenne sur 3 ans,2026-07-31,7,2027-02-28,104198.6666667,,Fin de campagne,2027,2
+AOP,Moyenne sur 3 ans,2026-07-31,8,2027-03-31,115500.3333333,,Fin de campagne,2027,3
+AOP,Moyenne sur 3 ans,2026-07-31,9,2027-04-30,121327.3333333,,Fin de campagne,2027,4
+AOP,Moyenne sur 3 ans,2026-07-31,10,2027-05-31,103918.3333333,,Fin de campagne,2027,5
+AOP,Moyenne sur 3 ans,2026-07-31,11,2027-06-30,143380.0000000,,Fin de campagne,2027,6
+AOP,Moyenne sur 3 ans,2026-07-31,12,2027-07-31,135763.6666667,,Fin de campagne,2027,7
+AOP,Moyenne sur 3 ans,2026-07-31,13,2027-08-31,104776.0000000,,Campagne suivante,2027,8
+AOP,Moyenne sur 3 ans,2026-07-31,14,2027-09-30,88753.0000000,,Campagne suivante,2027,9
+AOP,Moyenne sur 3 ans,2026-07-31,15,2027-10-31,85056.6666667,,Campagne suivante,2027,10
+AOP,Moyenne sur 3 ans,2026-07-31,16,2027-11-30,103427.3333333,,Campagne suivante,2027,11
+AOP,Moyenne sur 3 ans,2026-07-31,17,2027-12-31,98655.0000000,,Campagne suivante,2027,12
+AOP,Lissage sans pic,2026-07-31,1,2026-08-31,106655.5688149,,Estimation 2026,2026,8
+AOP,Lissage sans pic,2026-07-31,2,2026-09-30,84571.9425926,,Estimation 2026,2026,9
+AOP,Lissage sans pic,2026-07-31,3,2026-10-31,76195.7781801,,Estimation 2026,2026,10
+AOP,Lissage sans pic,2026-07-31,4,2026-11-30,91042.7047113,,Estimation 2026,2026,11
+AOP,Lissage sans pic,2026-07-31,5,2026-12-31,81984.3333281,,Estimation 2026,2026,12
+AOP,Lissage sans pic,2026-07-31,6,2027-01-31,105819.8820068,,Fin de campagne,2027,1
+AOP,Lissage sans pic,2026-07-31,7,2027-02-28,98878.1524802,,Fin de campagne,2027,2
+AOP,Lissage sans pic,2026-07-31,8,2027-03-31,112913.5136586,,Fin de campagne,2027,3
+AOP,Lissage sans pic,2026-07-31,9,2027-04-30,106812.9674906,,Fin de campagne,2027,4
+AOP,Lissage sans pic,2026-07-31,10,2027-05-31,109668.2803541,,Fin de campagne,2027,5
+AOP,Lissage sans pic,2026-07-31,11,2027-06-30,125939.6805663,,Fin de campagne,2027,6
+AOP,Lissage sans pic,2026-07-31,12,2027-07-31,137535.2149570,,Fin de campagne,2027,7
+AOP,Lissage sans pic,2026-07-31,13,2027-08-31,106655.5688149,,Campagne suivante,2027,8
+AOP,Lissage sans pic,2026-07-31,14,2027-09-30,84571.9425926,,Campagne suivante,2027,9
+AOP,Lissage sans pic,2026-07-31,15,2027-10-31,76195.7781801,,Campagne suivante,2027,10
+AOP,Lissage sans pic,2026-07-31,16,2027-11-30,91042.7047113,,Campagne suivante,2027,11
+AOP,Lissage sans pic,2026-07-31,17,2027-12-31,81984.3333281,,Campagne suivante,2027,12
+AOP,Lissage robuste,2026-07-31,1,2026-08-31,104784.9380596,,Estimation 2026,2026,8
+AOP,Lissage robuste,2026-07-31,2,2026-09-30,82714.2054689,,Estimation 2026,2026,9
+AOP,Lissage robuste,2026-07-31,3,2026-10-31,74351.2753024,,Estimation 2026,2026,10
+AOP,Lissage robuste,2026-07-31,4,2026-11-30,89211.1301963,,Estimation 2026,2026,11
+AOP,Lissage robuste,2026-07-31,5,2026-12-31,80166.2927662,,Estimation 2026,2026,12
+AOP,Lissage robuste,2026-07-31,6,2027-01-31,102470.0813771,,Fin de campagne,2027,1
+AOP,Lissage robuste,2026-07-31,7,2027-02-28,97086.6994085,,Fin de campagne,2027,2
+AOP,Lissage robuste,2026-07-31,8,2027-03-31,111103.3754746,,Fin de campagne,2027,3
+AOP,Lissage robuste,2026-07-31,9,2027-04-30,107328.4303392,,Fin de campagne,2027,4
+AOP,Lissage robuste,2026-07-31,10,2027-05-31,105662.4562758,,Fin de campagne,2027,5
+AOP,Lissage robuste,2026-07-31,11,2027-06-30,130384.3195756,,Fin de campagne,2027,6
+AOP,Lissage robuste,2026-07-31,12,2027-07-31,139168.1799159,,Fin de campagne,2027,7
+AOP,Lissage robuste,2026-07-31,13,2027-08-31,104784.9380596,,Campagne suivante,2027,8
+AOP,Lissage robuste,2026-07-31,14,2027-09-30,82714.2054689,,Campagne suivante,2027,9
+AOP,Lissage robuste,2026-07-31,15,2027-10-31,74351.2753024,,Campagne suivante,2027,10
+AOP,Lissage robuste,2026-07-31,16,2027-11-30,89211.1301963,,Campagne suivante,2027,11
+AOP,Lissage robuste,2026-07-31,17,2027-12-31,80166.2927662,,Campagne suivante,2027,12
+AOP,SARIMA,2026-07-31,1,2026-08-31,97861.8261413,,Estimation 2026,2026,8
+AOP,SARIMA,2026-07-31,2,2026-09-30,79410.8463930,,Estimation 2026,2026,9
+AOP,SARIMA,2026-07-31,3,2026-10-31,72537.9274939,,Estimation 2026,2026,10
+AOP,SARIMA,2026-07-31,4,2026-11-30,87207.2725614,,Estimation 2026,2026,11
+AOP,SARIMA,2026-07-31,5,2026-12-31,80948.8799690,,Estimation 2026,2026,12
+AOP,SARIMA,2026-07-31,6,2027-01-31,101466.7432117,,Fin de campagne,2027,1
+AOP,SARIMA,2026-07-31,7,2027-02-28,92255.0142735,,Fin de campagne,2027,2
+AOP,SARIMA,2026-07-31,8,2027-03-31,105340.4899513,,Fin de campagne,2027,3
+AOP,SARIMA,2026-07-31,9,2027-04-30,103721.3509124,,Fin de campagne,2027,4
+AOP,SARIMA,2026-07-31,10,2027-05-31,98358.6367644,,Fin de campagne,2027,5
+AOP,SARIMA,2026-07-31,11,2027-06-30,129730.1845977,,Fin de campagne,2027,6
+AOP,SARIMA,2026-07-31,12,2027-07-31,131226.0570527,,Fin de campagne,2027,7
+AOP,SARIMA,2026-07-31,13,2027-08-31,93639.7052454,,Campagne suivante,2027,8
+AOP,SARIMA,2026-07-31,14,2027-09-30,75188.7254971,,Campagne suivante,2027,9
+AOP,SARIMA,2026-07-31,15,2027-10-31,68315.8065980,,Campagne suivante,2027,10
+AOP,SARIMA,2026-07-31,16,2027-11-30,82985.1516655,,Campagne suivante,2027,11
+AOP,SARIMA,2026-07-31,17,2027-12-31,76726.7590731,,Campagne suivante,2027,12
+AOP,SARIMA intervention,2026-07-31,1,2026-08-31,98385.5381038,,Estimation 2026,2026,8
+AOP,SARIMA intervention,2026-07-31,2,2026-09-30,82169.3916980,,Estimation 2026,2026,9
+AOP,SARIMA intervention,2026-07-31,3,2026-10-31,75906.8594822,,Estimation 2026,2026,10
+AOP,SARIMA intervention,2026-07-31,4,2026-11-30,90642.2987299,,Estimation 2026,2026,11
+AOP,SARIMA intervention,2026-07-31,5,2026-12-31,85309.2172903,,Estimation 2026,2026,12
+AOP,SARIMA intervention,2026-07-31,6,2027-01-31,104344.3819254,,Fin de campagne,2027,1
+AOP,SARIMA intervention,2026-07-31,7,2027-02-28,94220.3296476,,Fin de campagne,2027,2
+AOP,SARIMA intervention,2026-07-31,8,2027-03-31,107281.7505361,,Fin de campagne,2027,3
+AOP,SARIMA intervention,2026-07-31,9,2027-04-30,107663.4996001,,Fin de campagne,2027,4
+AOP,SARIMA intervention,2026-07-31,10,2027-05-31,98917.1934658,,Fin de campagne,2027,5
+AOP,SARIMA intervention,2026-07-31,11,2027-06-30,131202.9620471,,Fin de campagne,2027,6
+AOP,SARIMA intervention,2026-07-31,12,2027-07-31,128499.7033154,,Fin de campagne,2027,7
+AOP,SARIMA intervention,2026-07-31,13,2027-08-31,94389.9530847,,Campagne suivante,2027,8
+AOP,SARIMA intervention,2026-07-31,14,2027-09-30,78173.8066789,,Campagne suivante,2027,9
+AOP,SARIMA intervention,2026-07-31,15,2027-10-31,71911.2744631,,Campagne suivante,2027,10
+AOP,SARIMA intervention,2026-07-31,16,2027-11-30,86646.7137108,,Campagne suivante,2027,11
+AOP,SARIMA intervention,2026-07-31,17,2027-12-31,81313.6322712,,Campagne suivante,2027,12
+AOP,Ridge harmonique,2026-07-31,1,2026-08-31,111342.5722381,,Estimation 2026,2026,8
+AOP,Ridge harmonique,2026-07-31,2,2026-09-30,86145.4121606,,Estimation 2026,2026,9
+AOP,Ridge harmonique,2026-07-31,3,2026-10-31,83425.6850140,,Estimation 2026,2026,10
+AOP,Ridge harmonique,2026-07-31,4,2026-11-30,93188.7734597,,Estimation 2026,2026,11
+AOP,Ridge harmonique,2026-07-31,5,2026-12-31,96358.8725336,,Estimation 2026,2026,12
+AOP,Ridge harmonique,2026-07-31,6,2027-01-31,101717.3894256,,Fin de campagne,2027,1
+AOP,Ridge harmonique,2026-07-31,7,2027-02-28,107197.1586135,,Fin de campagne,2027,2
+AOP,Ridge harmonique,2026-07-31,8,2027-03-31,110693.6455881,,Fin de campagne,2027,3
+AOP,Ridge harmonique,2026-07-31,9,2027-04-30,107023.9849163,,Fin de campagne,2027,4
+AOP,Ridge harmonique,2026-07-31,10,2027-05-31,115137.7129472,,Fin de campagne,2027,5
+AOP,Ridge harmonique,2026-07-31,11,2027-06-30,139741.7941583,,Fin de campagne,2027,6
+AOP,Ridge harmonique,2026-07-31,12,2027-07-31,142522.9198401,,Fin de campagne,2027,7
+AOP,Ridge harmonique,2026-07-31,13,2027-08-31,115682.4931907,,Campagne suivante,2027,8
+AOP,Ridge harmonique,2026-07-31,14,2027-09-30,88842.3438560,,Campagne suivante,2027,9
+AOP,Ridge harmonique,2026-07-31,15,2027-10-31,86865.3375576,,Campagne suivante,2027,10
+AOP,Ridge harmonique,2026-07-31,16,2027-11-30,97010.4362055,,Campagne suivante,2027,11
+AOP,Ridge harmonique,2026-07-31,17,2027-12-31,100966.4955004,,Campagne suivante,2027,12
+IGP,Naïf saisonnier,2026-07-31,1,2026-08-31,413070.0000000,,Estimation 2026,2026,8
+IGP,Naïf saisonnier,2026-07-31,2,2026-09-30,455491.0000000,,Estimation 2026,2026,9
+IGP,Naïf saisonnier,2026-07-31,3,2026-10-31,436552.0000000,,Estimation 2026,2026,10
+IGP,Naïf saisonnier,2026-07-31,4,2026-11-30,424263.0000000,,Estimation 2026,2026,11
+IGP,Naïf saisonnier,2026-07-31,5,2026-12-31,397151.0000000,,Estimation 2026,2026,12
+IGP,Naïf saisonnier,2026-07-31,6,2027-01-31,632727.0000000,,Fin de campagne,2027,1
+IGP,Naïf saisonnier,2026-07-31,7,2027-02-28,571438.0000000,,Fin de campagne,2027,2
+IGP,Naïf saisonnier,2026-07-31,8,2027-03-31,637362.0000000,,Fin de campagne,2027,3
+IGP,Naïf saisonnier,2026-07-31,9,2027-04-30,623221.0000000,,Fin de campagne,2027,4
+IGP,Naïf saisonnier,2026-07-31,10,2027-05-31,503590.0000000,,Fin de campagne,2027,5
+IGP,Naïf saisonnier,2026-07-31,11,2027-06-30,646652.0000000,,Fin de campagne,2027,6
+IGP,Naïf saisonnier,2026-07-31,12,2027-07-31,525830.0000000,,Fin de campagne,2027,7
+IGP,Naïf saisonnier,2026-07-31,13,2027-08-31,413070.0000000,,Campagne suivante,2027,8
+IGP,Naïf saisonnier,2026-07-31,14,2027-09-30,455491.0000000,,Campagne suivante,2027,9
+IGP,Naïf saisonnier,2026-07-31,15,2027-10-31,436552.0000000,,Campagne suivante,2027,10
+IGP,Naïf saisonnier,2026-07-31,16,2027-11-30,424263.0000000,,Campagne suivante,2027,11
+IGP,Naïf saisonnier,2026-07-31,17,2027-12-31,397151.0000000,,Campagne suivante,2027,12
+IGP,Lissage additif,2026-07-31,1,2026-08-31,426931.5176480,,Estimation 2026,2026,8
+IGP,Lissage additif,2026-07-31,2,2026-09-30,422830.2715022,,Estimation 2026,2026,9
+IGP,Lissage additif,2026-07-31,3,2026-10-31,413660.9654243,,Estimation 2026,2026,10
+IGP,Lissage additif,2026-07-31,4,2026-11-30,439505.1852141,,Estimation 2026,2026,11
+IGP,Lissage additif,2026-07-31,5,2026-12-31,356570.9512006,,Estimation 2026,2026,12
+IGP,Lissage additif,2026-07-31,6,2027-01-31,596063.4308259,,Fin de campagne,2027,1
+IGP,Lissage additif,2026-07-31,7,2027-02-28,543545.3531993,,Fin de campagne,2027,2
+IGP,Lissage additif,2026-07-31,8,2027-03-31,601033.5523752,,Fin de campagne,2027,3
+IGP,Lissage additif,2026-07-31,9,2027-04-30,579530.1651365,,Fin de campagne,2027,4
+IGP,Lissage additif,2026-07-31,10,2027-05-31,537233.9651727,,Fin de campagne,2027,5
+IGP,Lissage additif,2026-07-31,11,2027-06-30,614412.8099739,,Fin de campagne,2027,6
+IGP,Lissage additif,2026-07-31,12,2027-07-31,589812.3560848,,Fin de campagne,2027,7
+IGP,Lissage additif,2026-07-31,13,2027-08-31,426931.5176480,,Campagne suivante,2027,8
+IGP,Lissage additif,2026-07-31,14,2027-09-30,422830.2715022,,Campagne suivante,2027,9
+IGP,Lissage additif,2026-07-31,15,2027-10-31,413660.9654243,,Campagne suivante,2027,10
+IGP,Lissage additif,2026-07-31,16,2027-11-30,439505.1852141,,Campagne suivante,2027,11
+IGP,Lissage additif,2026-07-31,17,2027-12-31,356570.9512006,,Campagne suivante,2027,12
+IGP,Moyenne sur 3 ans,2026-07-31,1,2026-08-31,462965.6666667,,Estimation 2026,2026,8
+IGP,Moyenne sur 3 ans,2026-07-31,2,2026-09-30,468821.0000000,,Estimation 2026,2026,9
+IGP,Moyenne sur 3 ans,2026-07-31,3,2026-10-31,465676.3333333,,Estimation 2026,2026,10
+IGP,Moyenne sur 3 ans,2026-07-31,4,2026-11-30,467638.6666667,,Estimation 2026,2026,11
+IGP,Moyenne sur 3 ans,2026-07-31,5,2026-12-31,391653.0000000,,Estimation 2026,2026,12
+IGP,Moyenne sur 3 ans,2026-07-31,6,2027-01-31,658127.6666667,,Fin de campagne,2027,1
+IGP,Moyenne sur 3 ans,2026-07-31,7,2027-02-28,626326.0000000,,Fin de campagne,2027,2
+IGP,Moyenne sur 3 ans,2026-07-31,8,2027-03-31,637331.6666667,,Fin de campagne,2027,3
+IGP,Moyenne sur 3 ans,2026-07-31,9,2027-04-30,651332.6666667,,Fin de campagne,2027,4
+IGP,Moyenne sur 3 ans,2026-07-31,10,2027-05-31,534607.0000000,,Fin de campagne,2027,5
+IGP,Moyenne sur 3 ans,2026-07-31,11,2027-06-30,611876.3333333,,Fin de campagne,2027,6
+IGP,Moyenne sur 3 ans,2026-07-31,12,2027-07-31,590786.6666667,,Fin de campagne,2027,7
+IGP,Moyenne sur 3 ans,2026-07-31,13,2027-08-31,462965.6666667,,Campagne suivante,2027,8
+IGP,Moyenne sur 3 ans,2026-07-31,14,2027-09-30,468821.0000000,,Campagne suivante,2027,9
+IGP,Moyenne sur 3 ans,2026-07-31,15,2027-10-31,465676.3333333,,Campagne suivante,2027,10
+IGP,Moyenne sur 3 ans,2026-07-31,16,2027-11-30,467638.6666667,,Campagne suivante,2027,11
+IGP,Moyenne sur 3 ans,2026-07-31,17,2027-12-31,391653.0000000,,Campagne suivante,2027,12
+IGP,Lissage sans pic,2026-07-31,1,2026-08-31,443087.3168004,,Estimation 2026,2026,8
+IGP,Lissage sans pic,2026-07-31,2,2026-09-30,438848.2045258,,Estimation 2026,2026,9
+IGP,Lissage sans pic,2026-07-31,3,2026-10-31,429541.0382758,,Estimation 2026,2026,10
+IGP,Lissage sans pic,2026-07-31,4,2026-11-30,455247.3870643,,Estimation 2026,2026,11
+IGP,Lissage sans pic,2026-07-31,5,2026-12-31,372175.2730987,,Estimation 2026,2026,12
+IGP,Lissage sans pic,2026-07-31,6,2027-01-31,611529.7779201,,Fin de campagne,2027,1
+IGP,Lissage sans pic,2026-07-31,7,2027-02-28,558873.7340999,,Fin de campagne,2027,2
+IGP,Lissage sans pic,2026-07-31,8,2027-03-31,616224.1704615,,Fin de campagne,2027,3
+IGP,Lissage sans pic,2026-07-31,9,2027-04-30,594583.0161483,,Fin de campagne,2027,4
+IGP,Lissage sans pic,2026-07-31,10,2027-05-31,552148.9867084,,Fin de campagne,2027,5
+IGP,Lissage sans pic,2026-07-31,11,2027-06-30,598150.1366816,,Fin de campagne,2027,6
+IGP,Lissage sans pic,2026-07-31,12,2027-07-31,568012.2111606,,Fin de campagne,2027,7
+IGP,Lissage sans pic,2026-07-31,13,2027-08-31,443087.3168004,,Campagne suivante,2027,8
+IGP,Lissage sans pic,2026-07-31,14,2027-09-30,438848.2045258,,Campagne suivante,2027,9
+IGP,Lissage sans pic,2026-07-31,15,2027-10-31,429541.0382758,,Campagne suivante,2027,10
+IGP,Lissage sans pic,2026-07-31,16,2027-11-30,455247.3870643,,Campagne suivante,2027,11
+IGP,Lissage sans pic,2026-07-31,17,2027-12-31,372175.2730987,,Campagne suivante,2027,12
+IGP,Lissage robuste,2026-07-31,1,2026-08-31,432414.5033713,,Estimation 2026,2026,8
+IGP,Lissage robuste,2026-07-31,2,2026-09-30,428340.3411467,,Estimation 2026,2026,9
+IGP,Lissage robuste,2026-07-31,3,2026-10-31,419198.0935802,,Estimation 2026,2026,10
+IGP,Lissage robuste,2026-07-31,4,2026-11-30,445069.2127223,,Estimation 2026,2026,11
+IGP,Lissage robuste,2026-07-31,5,2026-12-31,362161.9303599,,Estimation 2026,2026,12
+IGP,Lissage robuste,2026-07-31,6,2027-01-31,601681.4845301,,Fin de campagne,2027,1
+IGP,Lissage robuste,2026-07-31,7,2027-02-28,547722.6297337,,Fin de campagne,2027,2
+IGP,Lissage robuste,2026-07-31,8,2027-03-31,613513.9184895,,Fin de campagne,2027,3
+IGP,Lissage robuste,2026-07-31,9,2027-04-30,568936.5256841,,Fin de campagne,2027,4
+IGP,Lissage robuste,2026-07-31,10,2027-05-31,542960.3773383,,Fin de campagne,2027,5
+IGP,Lissage robuste,2026-07-31,11,2027-06-30,608259.4312162,,Fin de campagne,2027,6
+IGP,Lissage robuste,2026-07-31,12,2027-07-31,574136.1205941,,Fin de campagne,2027,7
+IGP,Lissage robuste,2026-07-31,13,2027-08-31,432414.5033713,,Campagne suivante,2027,8
+IGP,Lissage robuste,2026-07-31,14,2027-09-30,428340.3411467,,Campagne suivante,2027,9
+IGP,Lissage robuste,2026-07-31,15,2027-10-31,419198.0935802,,Campagne suivante,2027,10
+IGP,Lissage robuste,2026-07-31,16,2027-11-30,445069.2127223,,Campagne suivante,2027,11
+IGP,Lissage robuste,2026-07-31,17,2027-12-31,362161.9303599,,Campagne suivante,2027,12
+IGP,SARIMA,2026-07-31,1,2026-08-31,422174.8246305,,Estimation 2026,2026,8
+IGP,SARIMA,2026-07-31,2,2026-09-30,417656.8153207,,Estimation 2026,2026,9
+IGP,SARIMA,2026-07-31,3,2026-10-31,408070.0170717,,Estimation 2026,2026,10
+IGP,SARIMA,2026-07-31,4,2026-11-30,433495.9800914,,Estimation 2026,2026,11
+IGP,SARIMA,2026-07-31,5,2026-12-31,350144.8757584,,Estimation 2026,2026,12
+IGP,SARIMA,2026-07-31,6,2027-01-31,589220.2075326,,Fin de campagne,2027,1
+IGP,SARIMA,2026-07-31,7,2027-02-28,536284.9184284,,Fin de campagne,2027,2
+IGP,SARIMA,2026-07-31,8,2027-03-31,593355.1108693,,Fin de campagne,2027,3
+IGP,SARIMA,2026-07-31,9,2027-04-30,571434.6164843,,Fin de campagne,2027,4
+IGP,SARIMA,2026-07-31,10,2027-05-31,528719.1564280,,Fin de campagne,2027,5
+IGP,SARIMA,2026-07-31,11,2027-06-30,605480.7238864,,Fin de campagne,2027,6
+IGP,SARIMA,2026-07-31,12,2027-07-31,580462.3676494,,Fin de campagne,2027,7
+IGP,SARIMA,2026-07-31,13,2027-08-31,416143.9256067,,Campagne suivante,2027,8
+IGP,SARIMA,2026-07-31,14,2027-09-30,411625.9162969,,Campagne suivante,2027,9
+IGP,SARIMA,2026-07-31,15,2027-10-31,402039.1180479,,Campagne suivante,2027,10
+IGP,SARIMA,2026-07-31,16,2027-11-30,427465.0810676,,Campagne suivante,2027,11
+IGP,SARIMA,2026-07-31,17,2027-12-31,344113.9767346,,Campagne suivante,2027,12
+IGP,SARIMA intervention,2026-07-31,1,2026-08-31,438109.4102842,,Estimation 2026,2026,8
+IGP,SARIMA intervention,2026-07-31,2,2026-09-30,433592.8001891,,Estimation 2026,2026,9
+IGP,SARIMA intervention,2026-07-31,3,2026-10-31,424006.0025120,,Estimation 2026,2026,10
+IGP,SARIMA intervention,2026-07-31,4,2026-11-30,449430.6971116,,Estimation 2026,2026,11
+IGP,SARIMA intervention,2026-07-31,5,2026-12-31,366080.9579757,,Estimation 2026,2026,12
+IGP,SARIMA intervention,2026-07-31,6,2027-01-31,605157.0016089,,Fin de campagne,2027,1
+IGP,SARIMA intervention,2026-07-31,7,2027-02-28,552222.1066766,,Fin de campagne,2027,2
+IGP,SARIMA intervention,2026-07-31,8,2027-03-31,609291.2940100,,Fin de campagne,2027,3
+IGP,SARIMA intervention,2026-07-31,9,2027-04-30,587371.4089413,,Fin de campagne,2027,4
+IGP,SARIMA intervention,2026-07-31,10,2027-05-31,544652.6048876,,Fin de campagne,2027,5
+IGP,SARIMA intervention,2026-07-31,11,2027-06-30,592168.5581704,,Fin de campagne,2027,6
+IGP,SARIMA intervention,2026-07-31,12,2027-07-31,567149.3356678,,Fin de campagne,2027,7
+IGP,SARIMA intervention,2026-07-31,13,2027-08-31,433872.7573211,,Campagne suivante,2027,8
+IGP,SARIMA intervention,2026-07-31,14,2027-09-30,429356.1472261,,Campagne suivante,2027,9
+IGP,SARIMA intervention,2026-07-31,15,2027-10-31,419769.3495490,,Campagne suivante,2027,10
+IGP,SARIMA intervention,2026-07-31,16,2027-11-30,445194.0441486,,Campagne suivante,2027,11
+IGP,SARIMA intervention,2026-07-31,17,2027-12-31,361844.3050127,,Campagne suivante,2027,12
+IGP,Ridge harmonique,2026-07-31,1,2026-08-31,466136.8426217,,Estimation 2026,2026,8
+IGP,Ridge harmonique,2026-07-31,2,2026-09-30,443051.9946962,,Estimation 2026,2026,9
+IGP,Ridge harmonique,2026-07-31,3,2026-10-31,453475.0907159,,Estimation 2026,2026,10
+IGP,Ridge harmonique,2026-07-31,4,2026-11-30,452399.1932657,,Estimation 2026,2026,11
+IGP,Ridge harmonique,2026-07-31,5,2026-12-31,457705.4431053,,Estimation 2026,2026,12
+IGP,Ridge harmonique,2026-07-31,6,2027-01-31,577199.1122249,,Fin de campagne,2027,1
+IGP,Ridge harmonique,2026-07-31,7,2027-02-28,630982.2338467,,Fin de campagne,2027,2
+IGP,Ridge harmonique,2026-07-31,8,2027-03-31,637998.2701064,,Fin de campagne,2027,3
+IGP,Ridge harmonique,2026-07-31,9,2027-04-30,596181.2781667,,Fin de campagne,2027,4
+IGP,Ridge harmonique,2026-07-31,10,2027-05-31,587067.2392871,,Fin de campagne,2027,5
+IGP,Ridge harmonique,2026-07-31,11,2027-06-30,650388.6524572,,Fin de campagne,2027,6
+IGP,Ridge harmonique,2026-07-31,12,2027-07-31,583478.1355301,,Fin de campagne,2027,7
+IGP,Ridge harmonique,2026-07-31,13,2027-08-31,491017.6156506,,Campagne suivante,2027,8
+IGP,Ridge harmonique,2026-07-31,14,2027-09-30,453566.6745789,,Campagne suivante,2027,9
+IGP,Ridge harmonique,2026-07-31,15,2027-10-31,467500.7074479,,Campagne suivante,2027,10
+IGP,Ridge harmonique,2026-07-31,16,2027-11-30,466629.4239051,,Campagne suivante,2027,11
+IGP,Ridge harmonique,2026-07-31,17,2027-12-31,478862.2840276,,Campagne suivante,2027,12
+Total,Naïf saisonnier,2026-07-31,1,2026-08-31,510944.0000000,,Estimation 2026,2026,8
+Total,Naïf saisonnier,2026-07-31,2,2026-09-30,546162.0000000,,Estimation 2026,2026,9
+Total,Naïf saisonnier,2026-07-31,3,2026-10-31,517152.0000000,,Estimation 2026,2026,10
+Total,Naïf saisonnier,2026-07-31,4,2026-11-30,510973.0000000,,Estimation 2026,2026,11
+Total,Naïf saisonnier,2026-07-31,5,2026-12-31,480601.0000000,,Estimation 2026,2026,12
+Total,Naïf saisonnier,2026-07-31,6,2027-01-31,737243.0000000,,Fin de campagne,2027,1
+Total,Naïf saisonnier,2026-07-31,7,2027-02-28,660837.0000000,,Fin de campagne,2027,2
+Total,Naïf saisonnier,2026-07-31,8,2027-03-31,743805.0000000,,Fin de campagne,2027,3
+Total,Naïf saisonnier,2026-07-31,9,2027-04-30,727632.0000000,,Fin de campagne,2027,4
+Total,Naïf saisonnier,2026-07-31,10,2027-05-31,601391.0000000,,Fin de campagne,2027,5
+Total,Naïf saisonnier,2026-07-31,11,2027-06-30,788020.0000000,,Fin de campagne,2027,6
+Total,Naïf saisonnier,2026-07-31,12,2027-07-31,664188.0000000,,Fin de campagne,2027,7
+Total,Naïf saisonnier,2026-07-31,13,2027-08-31,510944.0000000,,Campagne suivante,2027,8
+Total,Naïf saisonnier,2026-07-31,14,2027-09-30,546162.0000000,,Campagne suivante,2027,9
+Total,Naïf saisonnier,2026-07-31,15,2027-10-31,517152.0000000,,Campagne suivante,2027,10
+Total,Naïf saisonnier,2026-07-31,16,2027-11-30,510973.0000000,,Campagne suivante,2027,11
+Total,Naïf saisonnier,2026-07-31,17,2027-12-31,480601.0000000,,Campagne suivante,2027,12
+Total,Lissage additif,2026-07-31,1,2026-08-31,530500.6215418,,Estimation 2026,2026,8
+Total,Lissage additif,2026-07-31,2,2026-09-30,504335.3796929,,Estimation 2026,2026,9
+Total,Lissage additif,2026-07-31,3,2026-10-31,486810.0100970,,Estimation 2026,2026,10
+Total,Lissage additif,2026-07-31,4,2026-11-30,527521.2403961,,Estimation 2026,2026,11
+Total,Lissage additif,2026-07-31,5,2026-12-31,435548.9138830,,Estimation 2026,2026,12
+Total,Lissage additif,2026-07-31,6,2027-01-31,698896.8274802,,Fin de campagne,2027,1
+Total,Lissage additif,2026-07-31,7,2027-02-28,639457.1293464,,Fin de campagne,2027,2
+Total,Lissage additif,2026-07-31,8,2027-03-31,711000.4534142,,Fin de campagne,2027,3
+Total,Lissage additif,2026-07-31,9,2027-04-30,683415.6192899,,Fin de campagne,2027,4
+Total,Lissage additif,2026-07-31,10,2027-05-31,643995.1687610,,Fin de campagne,2027,5
+Total,Lissage additif,2026-07-31,11,2027-06-30,744575.5109281,,Fin de campagne,2027,6
+Total,Lissage additif,2026-07-31,12,2027-07-31,732484.9375015,,Fin de campagne,2027,7
+Total,Lissage additif,2026-07-31,13,2027-08-31,530500.6215418,,Campagne suivante,2027,8
+Total,Lissage additif,2026-07-31,14,2027-09-30,504335.3796929,,Campagne suivante,2027,9
+Total,Lissage additif,2026-07-31,15,2027-10-31,486810.0100970,,Campagne suivante,2027,10
+Total,Lissage additif,2026-07-31,16,2027-11-30,527521.2403961,,Campagne suivante,2027,11
+Total,Lissage additif,2026-07-31,17,2027-12-31,435548.9138830,,Campagne suivante,2027,12
+Total,Moyenne sur 3 ans,2026-07-31,1,2026-08-31,567741.6666667,,Estimation 2026,2026,8
+Total,Moyenne sur 3 ans,2026-07-31,2,2026-09-30,557574.0000000,,Estimation 2026,2026,9
+Total,Moyenne sur 3 ans,2026-07-31,3,2026-10-31,550733.0000000,,Estimation 2026,2026,10
+Total,Moyenne sur 3 ans,2026-07-31,4,2026-11-30,571066.0000000,,Estimation 2026,2026,11
+Total,Moyenne sur 3 ans,2026-07-31,5,2026-12-31,490308.0000000,,Estimation 2026,2026,12
+Total,Moyenne sur 3 ans,2026-07-31,6,2027-01-31,772515.3333333,,Fin de campagne,2027,1
+Total,Moyenne sur 3 ans,2026-07-31,7,2027-02-28,730524.6666667,,Fin de campagne,2027,2
+Total,Moyenne sur 3 ans,2026-07-31,8,2027-03-31,752832.0000000,,Fin de campagne,2027,3
+Total,Moyenne sur 3 ans,2026-07-31,9,2027-04-30,772660.0000000,,Fin de campagne,2027,4
+Total,Moyenne sur 3 ans,2026-07-31,10,2027-05-31,638525.3333333,,Fin de campagne,2027,5
+Total,Moyenne sur 3 ans,2026-07-31,11,2027-06-30,755256.3333333,,Fin de campagne,2027,6
+Total,Moyenne sur 3 ans,2026-07-31,12,2027-07-31,726550.3333333,,Fin de campagne,2027,7
+Total,Moyenne sur 3 ans,2026-07-31,13,2027-08-31,567741.6666667,,Campagne suivante,2027,8
+Total,Moyenne sur 3 ans,2026-07-31,14,2027-09-30,557574.0000000,,Campagne suivante,2027,9
+Total,Moyenne sur 3 ans,2026-07-31,15,2027-10-31,550733.0000000,,Campagne suivante,2027,10
+Total,Moyenne sur 3 ans,2026-07-31,16,2027-11-30,571066.0000000,,Campagne suivante,2027,11
+Total,Moyenne sur 3 ans,2026-07-31,17,2027-12-31,490308.0000000,,Campagne suivante,2027,12
+Total,Lissage sans pic,2026-07-31,1,2026-08-31,549015.1031628,,Estimation 2026,2026,8
+Total,Lissage sans pic,2026-07-31,2,2026-09-30,522718.4298764,,Estimation 2026,2026,9
+Total,Lissage sans pic,2026-07-31,3,2026-10-31,505061.1959931,,Estimation 2026,2026,10
+Total,Lissage sans pic,2026-07-31,4,2026-11-30,545639.9792469,,Estimation 2026,2026,11
+Total,Lissage sans pic,2026-07-31,5,2026-12-31,453535.7585898,,Estimation 2026,2026,12
+Total,Lissage sans pic,2026-07-31,6,2027-01-31,716752.0624098,,Fin de campagne,2027,1
+Total,Lissage sans pic,2026-07-31,7,2027-02-28,657181.1414449,,Fin de campagne,2027,2
+Total,Lissage sans pic,2026-07-31,8,2027-03-31,728592.9245219,,Fin de campagne,2027,3
+Total,Lissage sans pic,2026-07-31,9,2027-04-30,700876.6884305,,Fin de campagne,2027,4
+Total,Lissage sans pic,2026-07-31,10,2027-05-31,661324.0496972,,Fin de campagne,2027,5
+Total,Lissage sans pic,2026-07-31,11,2027-06-30,723622.8725199,,Fin de campagne,2027,6
+Total,Lissage sans pic,2026-07-31,12,2027-07-31,705107.2094216,,Fin de campagne,2027,7
+Total,Lissage sans pic,2026-07-31,13,2027-08-31,549015.1031628,,Campagne suivante,2027,8
+Total,Lissage sans pic,2026-07-31,14,2027-09-30,522718.4298764,,Campagne suivante,2027,9
+Total,Lissage sans pic,2026-07-31,15,2027-10-31,505061.1959931,,Campagne suivante,2027,10
+Total,Lissage sans pic,2026-07-31,16,2027-11-30,545639.9792469,,Campagne suivante,2027,11
+Total,Lissage sans pic,2026-07-31,17,2027-12-31,453535.7585898,,Campagne suivante,2027,12
+Total,Lissage robuste,2026-07-31,1,2026-08-31,534599.4364760,,Estimation 2026,2026,8
+Total,Lissage robuste,2026-07-31,2,2026-09-30,510394.7417511,,Estimation 2026,2026,9
+Total,Lissage robuste,2026-07-31,3,2026-10-31,492879.9484045,,Estimation 2026,2026,10
+Total,Lissage robuste,2026-07-31,4,2026-11-30,533601.2796313,,Estimation 2026,2026,11
+Total,Lissage robuste,2026-07-31,5,2026-12-31,441639.4652855,,Estimation 2026,2026,12
+Total,Lissage robuste,2026-07-31,6,2027-01-31,704997.7705394,,Fin de campagne,2027,1
+Total,Lissage robuste,2026-07-31,7,2027-02-28,641302.7155746,,Fin de campagne,2027,2
+Total,Lissage robuste,2026-07-31,8,2027-03-31,729842.9159753,,Fin de campagne,2027,3
+Total,Lissage robuste,2026-07-31,9,2027-04-30,684041.7575829,,Fin de campagne,2027,4
+Total,Lissage robuste,2026-07-31,10,2027-05-31,650138.8851392,,Fin de campagne,2027,5
+Total,Lissage robuste,2026-07-31,11,2027-06-30,740586.4327385,,Fin de campagne,2027,6
+Total,Lissage robuste,2026-07-31,12,2027-07-31,711407.9634062,,Fin de campagne,2027,7
+Total,Lissage robuste,2026-07-31,13,2027-08-31,534599.4364760,,Campagne suivante,2027,8
+Total,Lissage robuste,2026-07-31,14,2027-09-30,510394.7417511,,Campagne suivante,2027,9
+Total,Lissage robuste,2026-07-31,15,2027-10-31,492879.9484045,,Campagne suivante,2027,10
+Total,Lissage robuste,2026-07-31,16,2027-11-30,533601.2796313,,Campagne suivante,2027,11
+Total,Lissage robuste,2026-07-31,17,2027-12-31,441639.4652855,,Campagne suivante,2027,12
+Total,SARIMA,2026-07-31,1,2026-08-31,524865.4435949,,Estimation 2026,2026,8
+Total,SARIMA,2026-07-31,2,2026-09-30,498071.3940675,,Estimation 2026,2026,9
+Total,SARIMA,2026-07-31,3,2026-10-31,479916.9200702,,Estimation 2026,2026,10
+Total,SARIMA,2026-07-31,4,2026-11-30,519998.5077714,,Estimation 2026,2026,11
+Total,SARIMA,2026-07-31,5,2026-12-31,427397.2843269,,Estimation 2026,2026,12
+Total,SARIMA,2026-07-31,6,2027-01-31,690116.1705461,,Fin de campagne,2027,1
+Total,SARIMA,2026-07-31,7,2027-02-28,630047.6951333,,Fin de campagne,2027,2
+Total,SARIMA,2026-07-31,8,2027-03-31,700961.9900645,,Fin de campagne,2027,3
+Total,SARIMA,2026-07-31,9,2027-04-30,672748.8053201,,Fin de campagne,2027,4
+Total,SARIMA,2026-07-31,10,2027-05-31,632698.6347491,,Fin de campagne,2027,5
+Total,SARIMA,2026-07-31,11,2027-06-30,732650.4779027,,Fin de campagne,2027,6
+Total,SARIMA,2026-07-31,12,2027-07-31,719930.4195613,,Fin de campagne,2027,7
+Total,SARIMA,2026-07-31,13,2027-08-31,516149.5673093,,Campagne suivante,2027,8
+Total,SARIMA,2026-07-31,14,2027-09-30,489355.5177819,,Campagne suivante,2027,9
+Total,SARIMA,2026-07-31,15,2027-10-31,471201.0437846,,Campagne suivante,2027,10
+Total,SARIMA,2026-07-31,16,2027-11-30,511282.6314858,,Campagne suivante,2027,11
+Total,SARIMA,2026-07-31,17,2027-12-31,418681.4080413,,Campagne suivante,2027,12
+Total,SARIMA intervention,2026-07-31,1,2026-08-31,543122.3135067,,Estimation 2026,2026,8
+Total,SARIMA intervention,2026-07-31,2,2026-09-30,516331.1348413,,Estimation 2026,2026,9
+Total,SARIMA intervention,2026-07-31,3,2026-10-31,498177.0915182,,Estimation 2026,2026,10
+Total,SARIMA intervention,2026-07-31,4,2026-11-30,538256.7974722,,Estimation 2026,2026,11
+Total,SARIMA intervention,2026-07-31,5,2026-12-31,445658.3769987,,Estimation 2026,2026,12
+Total,SARIMA intervention,2026-07-31,6,2027-01-31,708377.5844128,,Fin de campagne,2027,1
+Total,SARIMA intervention,2026-07-31,7,2027-02-28,648309.1809931,,Fin de campagne,2027,2
+Total,SARIMA intervention,2026-07-31,8,2027-03-31,719221.7597041,,Fin de campagne,2027,3
+Total,SARIMA intervention,2026-07-31,9,2027-04-30,691010.5958546,,Fin de campagne,2027,4
+Total,SARIMA intervention,2026-07-31,10,2027-05-31,650953.5646126,,Fin de campagne,2027,5
+Total,SARIMA intervention,2026-07-31,11,2027-06-30,714611.6526685,,Fin de campagne,2027,6
+Total,SARIMA intervention,2026-07-31,12,2027-07-31,701887.6312517,,Fin de campagne,2027,7
+Total,SARIMA intervention,2026-07-31,13,2027-08-31,536191.7923592,,Campagne suivante,2027,8
+Total,SARIMA intervention,2026-07-31,14,2027-09-30,509400.6136938,,Campagne suivante,2027,9
+Total,SARIMA intervention,2026-07-31,15,2027-10-31,491246.5703707,,Campagne suivante,2027,10
+Total,SARIMA intervention,2026-07-31,16,2027-11-30,531326.2763246,,Campagne suivante,2027,11
+Total,SARIMA intervention,2026-07-31,17,2027-12-31,438727.8558512,,Campagne suivante,2027,12
+Total,Ridge harmonique,2026-07-31,1,2026-08-31,575198.9865131,,Estimation 2026,2026,8
+Total,Ridge harmonique,2026-07-31,2,2026-09-30,527331.3123200,,Estimation 2026,2026,9
+Total,Ridge harmonique,2026-07-31,3,2026-10-31,535260.1709528,,Estimation 2026,2026,10
+Total,Ridge harmonique,2026-07-31,4,2026-11-30,543454.6416713,,Estimation 2026,2026,11
+Total,Ridge harmonique,2026-07-31,5,2026-12-31,552157.7503755,,Estimation 2026,2026,12
+Total,Ridge harmonique,2026-07-31,6,2027-01-31,675170.6707828,,Fin de campagne,2027,1
+Total,Ridge harmonique,2026-07-31,7,2027-02-28,735061.8296191,,Fin de campagne,2027,2
+Total,Ridge harmonique,2026-07-31,8,2027-03-31,744768.9951509,,Fin de campagne,2027,3
+Total,Ridge harmonique,2026-07-31,9,2027-04-30,698759.1569230,,Fin de campagne,2027,4
+Total,Ridge harmonique,2026-07-31,10,2027-05-31,699525.2813256,,Fin de campagne,2027,5
+Total,Ridge harmonique,2026-07-31,11,2027-06-30,787083.6054411,,Fin de campagne,2027,6
+Total,Ridge harmonique,2026-07-31,12,2027-07-31,724285.3311852,,Fin de campagne,2027,7
+Total,Ridge harmonique,2026-07-31,13,2027-08-31,604004.7278483,,Campagne suivante,2027,8
+Total,Ridge harmonique,2026-07-31,14,2027-09-30,539878.7956058,,Campagne suivante,2027,9
+Total,Ridge harmonique,2026-07-31,15,2027-10-31,552033.9698781,,Campagne suivante,2027,10
+Total,Ridge harmonique,2026-07-31,16,2027-11-30,561144.1540110,,Campagne suivante,2027,11
+Total,Ridge harmonique,2026-07-31,17,2027-12-31,577500.8276134,,Campagne suivante,2027,12
+Total,Somme des lissages,2026-07-31,1,2026-08-31,530574.2558110,,Estimation 2026,2026,8
+Total,Somme des lissages,2026-07-31,2,2026-09-30,504405.5519877,,Estimation 2026,2026,9
+Total,Somme des lissages,2026-07-31,3,2026-10-31,486876.6299615,,Estimation 2026,2026,10
+Total,Somme des lissages,2026-07-31,4,2026-11-30,527584.0456528,,Estimation 2026,2026,11
+Total,Somme des lissages,2026-07-31,5,2026-12-31,435608.2700569,,Estimation 2026,2026,12
+Total,Somme des lissages,2026-07-31,6,2027-01-31,698952.6950707,,Fin de campagne,2027,1
+Total,Somme des lissages,2026-07-31,7,2027-02-28,639509.6892906,,Fin de campagne,2027,2
+Total,Somme des lissages,2026-07-31,8,2027-03-31,711049.6408739,,Fin de campagne,2027,3
+Total,Somme des lissages,2026-07-31,9,2027-04-30,683461.7825112,,Fin de campagne,2027,4
+Total,Somme des lissages,2026-07-31,10,2027-05-31,644037.7293110,,Fin de campagne,2027,5
+Total,Somme des lissages,2026-07-31,11,2027-06-30,744614.9765300,,Fin de campagne,2027,6
+Total,Somme des lissages,2026-07-31,12,2027-07-31,732520.8488084,,Fin de campagne,2027,7
+Total,Somme des lissages,2026-07-31,13,2027-08-31,530574.2558110,,Campagne suivante,2027,8
+Total,Somme des lissages,2026-07-31,14,2027-09-30,504405.5519877,,Campagne suivante,2027,9
+Total,Somme des lissages,2026-07-31,15,2027-10-31,486876.6299615,,Campagne suivante,2027,10
+Total,Somme des lissages,2026-07-31,16,2027-11-30,527584.0456528,,Campagne suivante,2027,11
+Total,Somme des lissages,2026-07-31,17,2027-12-31,435608.2700569,,Campagne suivante,2027,12

@@ -1,0 +1,16 @@
+* text=auto eol=lf
+data/raw/** -text
+data/contexte/** -text
+data/*manifest.csv -text
+*.xlsx binary
+*.xls binary
+*.pdf binary
+*.png binary
+*.sqlite binary
+*.ttf binary
+docs/index.html linguist-generated=true
+outputs/**/*.csv linguist-generated=true
+data/processed/*.csv linguist-generated=true
+powerbi/**/*.json linguist-generated=true
+data/sources.csv -text whitespace=cr-at-eol
+src/fonts/**/OFL.txt -text -whitespace

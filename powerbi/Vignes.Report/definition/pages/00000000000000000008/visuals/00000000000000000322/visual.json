@@ -1,0 +1,154 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "00000000000000000322",
+  "position": {
+    "x": 18,
+    "y": 341,
+    "z": 2,
+    "width": 1242,
+    "height": 358,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Corrections"
+                    }
+                  },
+                  "Property": "Série"
+                }
+              },
+              "queryRef": "Corrections.Série",
+              "nativeQueryRef": "Série"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Corrections"
+                    }
+                  },
+                  "Property": "Départs"
+                }
+              },
+              "queryRef": "Corrections.Départs",
+              "nativeQueryRef": "Départs"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Corrections"
+                    }
+                  },
+                  "Property": "Mois"
+                }
+              },
+              "queryRef": "Corrections.Mois",
+              "nativeQueryRef": "Mois"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Corrections"
+                    }
+                  },
+                  "Property": "Correction"
+                }
+              },
+              "queryRef": "Corrections.Correction",
+              "nativeQueryRef": "Correction"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Corrections"
+                    }
+                  },
+                  "Property": "Cas"
+                }
+              },
+              "queryRef": "Corrections.Cas",
+              "nativeQueryRef": "Cas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Corrections"
+                    }
+                  },
+                  "Property": "MAE corrigée"
+                }
+              },
+              "queryRef": "Corrections.MAE corrigée",
+              "nativeQueryRef": "MAE corrigée"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Corrections"
+                    }
+                  },
+                  "Property": "Biais résiduel"
+                }
+              },
+              "queryRef": "Corrections.Biais résiduel",
+              "nativeQueryRef": "Biais résiduel"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Corrections • après 12 erreurs échues • comparaison avec la ligne brut sur les mêmes dates'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#77213E'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

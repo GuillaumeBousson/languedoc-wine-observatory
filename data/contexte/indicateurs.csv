@@ -1,0 +1,10 @@
+cle,periode,perimetre,valeur,unite,variation_pct,source
+recolte_lr,2026,Bassin LR,11.07,Mhl,25,REC
+export_lr,12 mois à fin septembre 2026,LR,2375462,hl,-4.9,EXP13
+export_val,12 mois à fin septembre 2026,LR,739999710,EUR,-7.2,EXP13
+gd_lr,12 mois à P10 2026,Vins tranquilles LR en grande distribution France,2528509,hl,-1.9,GD18
+gd_aop,12 mois à P10 2026,AOC LR en grande distribution France,247452,hl,-8.3,GD18
+dist_2020,Juin et juillet 2020,IGP Pays d’Oc,266709,hl,,DIS20
+demande_11,25 novembre 2026,Distillation demandée Aude,53848,hl,,DIS26
+demande_34,25 novembre 2026,Distillation demandée Hérault,60983,hl,,DIS26
+arrachage,26 novembre 2026,LR surfaces payées,4640,ha,,ARR

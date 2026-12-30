@@ -1,0 +1,126 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "000000000000000001f8",
+  "position": {
+    "x": 20,
+    "y": 244,
+    "z": 4,
+    "width": 1230,
+    "height": 450,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Sensibilite"
+                    }
+                  },
+                  "Property": "Département"
+                }
+              },
+              "queryRef": "Sensibilite.Département",
+              "nativeQueryRef": "Département"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Sensibilite"
+                    }
+                  },
+                  "Property": "Catégorie"
+                }
+              },
+              "queryRef": "Sensibilite.Catégorie",
+              "nativeQueryRef": "Catégorie"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Sensibilite"
+                    }
+                  },
+                  "Property": "Choc en %"
+                }
+              },
+              "queryRef": "Sensibilite.Choc en %",
+              "nativeQueryRef": "Choc en %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Sensibilite"
+                    }
+                  },
+                  "Property": "Effet hl"
+                }
+              },
+              "queryRef": "Sensibilite.Effet hl",
+              "nativeQueryRef": "Effet hl"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Sensibilite"
+                    }
+                  },
+                  "Property": "Total simulé hl"
+                }
+              },
+              "queryRef": "Sensibilite.Total simulé hl",
+              "nativeQueryRef": "Total simulé hl"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Volume simulé à partir du bilan 2025-2026  •  Un choc par ligne, autres segments constants'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#77213E'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

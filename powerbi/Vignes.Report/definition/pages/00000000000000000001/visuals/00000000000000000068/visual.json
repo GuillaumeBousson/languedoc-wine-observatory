@@ -1,0 +1,140 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "00000000000000000068",
+  "position": {
+    "x": 18,
+    "y": 354,
+    "z": 4,
+    "width": 1242,
+    "height": 350,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Bilan"
+                    }
+                  },
+                  "Property": "Campagne"
+                }
+              },
+              "queryRef": "Bilan.Campagne",
+              "nativeQueryRef": "Campagne"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Bilan"
+                    }
+                  },
+                  "Property": "Département"
+                }
+              },
+              "queryRef": "Bilan.Département",
+              "nativeQueryRef": "Département"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Bilan"
+                    }
+                  },
+                  "Property": "Catégorie"
+                }
+              },
+              "queryRef": "Bilan.Catégorie",
+              "nativeQueryRef": "Catégorie"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Bilan"
+                    }
+                  },
+                  "Property": "Sorties hl"
+                }
+              },
+              "queryRef": "Bilan.Sorties hl",
+              "nativeQueryRef": "Sorties hl"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Bilan"
+                    }
+                  },
+                  "Property": "Écart hl"
+                }
+              },
+              "queryRef": "Bilan.Écart hl",
+              "nativeQueryRef": "Écart hl"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Bilan"
+                    }
+                  },
+                  "Property": "Variation"
+                }
+              },
+              "queryRef": "Bilan.Variation",
+              "nativeQueryRef": "Variation"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Détail en hl  •  IGP de mars 2024 reconstituées sous hypothèse'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#77213E'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

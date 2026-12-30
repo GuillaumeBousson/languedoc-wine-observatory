@@ -1,0 +1,98 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "000000000000000000cc",
+  "position": {
+    "x": 790,
+    "y": 364,
+    "z": 4,
+    "width": 468,
+    "height": 334,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Faugeres"
+                    }
+                  },
+                  "Property": "Inventaire"
+                }
+              },
+              "queryRef": "Faugeres.Inventaire",
+              "nativeQueryRef": "Inventaire"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Faugeres"
+                    }
+                  },
+                  "Property": "Couleur"
+                }
+              },
+              "queryRef": "Faugeres.Couleur",
+              "nativeQueryRef": "Couleur"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Faugeres"
+                    }
+                  },
+                  "Property": "Faugères hl"
+                }
+              },
+              "queryRef": "Faugeres.Faugères hl",
+              "nativeQueryRef": "Faugères hl"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Faugères par couleur'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#77213E'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.ruff_cache/
+.pytest_cache/
+**/.pbi/
+*.tmp
+*.pyc
+.DS_Store
+Thumbs.db

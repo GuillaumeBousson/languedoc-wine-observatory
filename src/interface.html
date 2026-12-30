@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Observatoire viticole du Languedoc · Aude et Hérault</title>
+    <meta
+      name="description"
+      content="Dix campagnes de sorties de chais dans l’Aude et l’Hérault. Stocks par couleur, prévisions et scénarios de récolte pour 2026-2027."
+    />
+    <meta name="author" content="Guillaume Bousson" />
+    <meta name="theme-color" content="#70233e" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Observatoire viticole du Languedoc" />
+    <meta property="og:description" content="Aude et Hérault. Dix campagnes de sorties de chais, les stocks à la production et les perspectives pour 2027." />
+    <meta property="og:url" content="https://guillaumebousson.github.io/languedoc-wine-observatory/" />
+    <meta property="og:image" content="https://guillaumebousson.github.io/languedoc-wine-observatory/sorties-2027.png" />
+    <meta property="og:image:alt" content="Volumes AOP et IGP observés ou estimés en 2026 et prévus pour 2027" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23722340'/%3E%3Cpath fill='none' stroke='%23f8eaca' stroke-width='2' d='M5 10 16 26 27 10M6 17l7 10M26 17l-7 10M11 9l5 8 5-8'/%3E%3C/svg%3E" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        color: #272b2c;
+        background: #f8f6f1;
+        font:
+          15px/1.5 system-ui,
+          -apple-system,
+          Arial,
+          sans-serif;
+        --v: #73233d;
+        --t: #11695f;
+        --g: #5a625f;
+        --b: #dedbd3;
+        font-variant-numeric: tabular-nums;
+      }
+      header {
+        color: #fff;
+        background: linear-gradient(112deg, #44152a, #76253c 72%, #682338);
+        position: relative;
+        overflow: hidden;
+      }
+      header svg {
+        position: absolute;
+        height: 100%;
+        right: 0;
+        top: 0;
+        opacity: 0.24;
+        pointer-events: none;
+      }
+      .in,
+      main,
+      footer {
+        max-width: 1220px;
+        margin: auto;
+        padding: 0 32px;
+      }
+      .in {
+        position: relative;
+      }
+      header .in {
+        padding-top: 28px;
+        padding-bottom: 30px;
+      }
+      .eyebrow,
+      .tag,
+      .micro {
+        font-weight: 700;
+        font-size: 11px;
+        letter-spacing: 1.55px;
+        text-transform: uppercase;
+      }
+      .eyebrow {
+        display: flex;
+        justify-content: space-between;
+        color: #f5e1ce;
+        gap: 14px;
+      }
+      .eyebrow span:last-child {
+        text-align: right;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: Georgia, serif;
+        font-weight: 400;
+        line-height: 1.15;
+        letter-spacing: -0.7px;
+      }
+      h1 {
+        font-size: clamp(34px, 4.4vw, 59px);
+        margin: 22px 0 8px;
+      }
+      header p {
+        margin: 0;
+        color: #f1e4dc;
+      }
+      nav {
+        background: #fff;
+        border-bottom: 1px solid var(--b);
+      }
+      nav .in {
+        display: flex;
+        gap: 28px;
+        overflow: auto;
+      }
+      button,
+      select {
+        font: inherit;
+        cursor: pointer;
+        color: inherit;
+      }
+      button {
+        background: none;
+        border: 0;
+      }
+      nav button {
+        white-space: nowrap;
+        padding: 16px 0 14px;
+        border-bottom: 3px solid transparent;
+        color: #555e5b;
+        font-weight: 600;
+        font-size: 14px;
+      }
+      nav button.on {
+        color: var(--v);
+        border-color: var(--v);
+      }
+      button:hover {
+        color: var(--t);
+      }
+      button:focus-visible,
+      select:focus-visible {
+        outline: 2px solid #cc944a;
+        outline-offset: -2px;
+      }
+      main {
+        padding-top: 25px;
+        padding-bottom: 26px;
+      }
+      h2 {
+        font-size: clamp(26px, 3vw, 37px);
+        margin: 6px 0 4px;
+        color: #422032;
+      }
+      h3 {
+        font-size: 23px;
+        margin: 0 0 8px;
+        letter-spacing: -0.3px;
+      }
+      .tag {
+        color: var(--t);
+      }
+      .top,
+      .tools,
+      .leg,
+      .row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .tools {
+        justify-content: flex-start;
+        align-items: end;
+      }
+      select,
+      .dl {
+        display: block;
+        color: #442135;
+        background: white;
+        border: 1px solid #cfccc4;
+        border-radius: 6px;
+        padding: 8px 11px;
+        font-size: 14px;
+        font-weight: 600;
+        max-width: 100%;
+      }
+      label,
+      .note,
+      .small {
+        color: var(--g);
+        font-size: 13px;
+      }
+      label select {
+        margin-top: 4px;
+      }
+      p {
+        margin: 7px 0 11px;
+      }
+      .kpis,
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+        margin: 20px 0;
+      }
+      .kpis div,
+      .card {
+        border: 1px solid var(--b);
+        background: white;
+        border-radius: 10px;
+        padding: 21px 23px;
+        min-width: 0;
+      }
+      .kpis strong {
+        display: block;
+        font:
+          normal clamp(27px, 3.2vw, 40px)/1.3 Georgia,
+          serif;
+        letter-spacing: -0.7px;
+        color: var(--v);
+        margin: 6px 0;
+      }
+      .micro {
+        letter-spacing: 0.8px;
+        font-size: 11px;
+        color: var(--g);
+      }
+      .grid {
+        grid-template-columns: 1.45fr 1fr;
+      }
+      .grid.equal {
+        grid-template-columns: 1fr 1fr;
+      }
+      .card .top {
+        margin-bottom: 10px;
+      }
+      .insight {
+        padding: 16px 20px;
+        background: #e4eee8;
+        border-left: 3px solid var(--t);
+        color: #144a41;
+        margin: 16px 0;
+        border-radius: 0 6px 6px 0;
+      }
+      .chart {
+        width: 100%;
+        max-height: 300px;
+        display: block;
+        overflow: visible;
+      }
+      .chart text {
+        fill: #626966;
+        font-family: system-ui, sans-serif;
+      }
+      .chart circle {
+        cursor: crosshair;
+      }
+      .chart circle:hover {
+        r: 6;
+      }
+      .scroll {
+        overflow-x: auto;
+      }
+      table {
+        border-collapse: collapse;
+        font-size: 13px;
+        width: 100%;
+        white-space: nowrap;
+      }
+      td,
+      th {
+        text-align: right;
+        border-bottom: 1px solid #e8e5de;
+        padding: 11px 9px;
+      }
+      td:first-child,
+      th:first-child {
+        text-align: left;
+        padding-left: 1px;
+      }
+      th {
+        font-size: 12px;
+        color: #595c56;
+      }
+      tr.focus {
+        background: #f1f5ee;
+        color: var(--t);
+        font-weight: 700;
+      }
+      .neg {
+        color: #923151;
+      }
+      .pos {
+        color: #12675b;
+      }
+      .leg {
+        justify-content: flex-start;
+        font-size: 12px;
+        gap: 18px;
+        margin: 10px 0 4px;
+      }
+      .leg b:before {
+        content: "";
+        display: inline-block;
+        width: 10px;
+        height: 10px;
+        margin-right: 6px;
+        border-radius: 50%;
+        background: var(--cl);
+      }
+      .unit {
+        color: var(--g);
+        font-size: 12px;
+      }
+      .bar {
+        height: 8px;
+        background: #f0ede8;
+        border-radius: 4px;
+        overflow: hidden;
+        margin: 6px 0 17px;
+      }
+      .bar i {
+        display: block;
+        height: 100%;
+        border-radius: 4px;
+      }
+      .row {
+        font-size: 14px;
+        margin-top: 8px;
+      }
+      .dl {
+        padding: 6px 12px;
+        font-size: 12px;
+      }
+      .small {
+        margin-top: 11px;
+      }
+      .tip {
+        position: fixed;
+        pointer-events: none;
+        background: #24242b;
+        color: white;
+        z-index: 10;
+        font-size: 13px;
+        border-radius: 5px;
+        padding: 9px 14px;
+      }
+      footer {
+        padding-bottom: 32px;
+        color: var(--g);
+        font-size: 13px;
+      }
+      footer .top {
+        border-top: 1px solid var(--b);
+        padding-top: 17px;
+      }
+      a {
+        color: var(--t);
+      }
+      input {
+        accent-color: var(--v);
+        width: 100%;
+      }
+      output {
+        color: var(--v);
+        font-size: 23px;
+        font-weight: 600;
+      }
+      .big {
+        font: 35px Georgia;
+        color: var(--v);
+      }
+      .pill {
+        font-size: 12px;
+        color: #82411d;
+        background: #fff2df;
+        padding: 5px 10px;
+        border-radius: 4px;
+      }
+      summary {
+        cursor: pointer;
+        color: var(--t);
+        font-weight: 600;
+      }
+      details {
+        margin-top: 18px;
+      }
+      @media (max-width: 850px) {
+        .grid,
+        .grid.equal {
+          grid-template-columns: 1fr;
+        }
+        .in,
+        main,
+        footer {
+          padding-left: 17px;
+          padding-right: 17px;
+        }
+        .kpis {
+          gap: 7px;
+        }
+        .kpis div {
+          padding: 13px;
+        }
+        .eyebrow {
+          font-size: 10px;
+        }
+        .card {
+          padding: 17px;
+        }
+        .tools {
+          gap: 8px;
+        }
+        nav .in {
+          gap: 22px;
+        }
+        .micro {
+          font-size: 10px;
+        }
+      }
+      @media (max-width: 660px) {
+        .kpis {
+          grid-template-columns: 1fr;
+        }
+        .kpis div {
+          display: grid;
+          grid-template-columns: 1fr auto;
+          align-items: center;
+          gap: 4px 10px;
+        }
+        .kpis strong {
+          margin: 0;
+          font-size: 26px;
+        }
+        .kpis .note {
+          grid-column: span 2;
+        }
+        header svg {
+          opacity: 0.13;
+        }
+        .tools label {
+          max-width: 100%;
+        }
+        nav .in {
+          flex-wrap: wrap;
+          gap: 0 15px;
+        }
+        nav button {
+          font-size: 12px;
+          padding: 10px 0 7px;
+        }
+        .eyebrow {
+          letter-spacing: 1px;
+        }
+        header .in {
+          padding-bottom: 22px;
+        }
+        .card {
+          padding: 15px;
+        }
+        .top .tag {
+          font-size: 10px;
+        }
+      }
+      nav .in {
+        overflow: auto;
+        gap: clamp(16px, 2.4vw, 36px);
+      }
+      nav button {
+        white-space: nowrap;
+      }
+      nav::-webkit-scrollbar {
+        display: none;
+      }
+      .chart2 {
+        display: block;
+        width: 100%;
+        margin: auto;
+        max-height: 375px;
+      }
+      .leg {
+        flex-wrap: wrap;
+      }
+      .chart2 text {
+        fill: #4a5551;
+      }
+      .important {
+        color: var(--v);
+        font-weight: bold;
+      }
+      .story {
+        font:
+          18px/1.5 Georgia,
+          serif;
+      }
+      .band {
+        padding: 10px 0;
+      }
+      .tools select {
+        max-width: 100%;
+      }
+      .kpis strong {
+        overflow-wrap: anywhere;
+      }
+      @media (max-width: 720px) {
+        nav .in {
+          row-gap: 0;
+          flex-wrap: wrap;
+          column-gap: 13px;
+        }
+        nav button {
+          padding: 7px 0;
+          font-size: 12px;
+        }
+        .kpis strong {
+          font-size: 22px;
+        }
+        .tools {
+          max-width: 100%;
+          flex-wrap: wrap;
+        }
+        .top {
+          align-items: flex-start;
+        }
+      }
+      @media print {
+        header {
+          background: white;
+          color: var(--v);
+        }
+        nav {
+          display: none;
+        }
+        .card {
+          break-inside: avoid;
+        }
+        .dl {
+          display: none;
+        }
+      }
+      summary {
+        font-weight: 600;
+        color: var(--t);
+        padding: 9px 0;
+        cursor: pointer;
+      }
+      button:focus-visible,
+      select:focus-visible,
+      summary:focus-visible {
+        outline: 2px solid #14695d;
+        outline-offset: 3px;
+      }
+      .gainline {
+        display: grid;
+        grid-template-columns: 100px 1fr 118px;
+        align-items: center;
+        gap: 14px;
+        padding: 8px 0;
+        font-size: 14px;
+      }
+      .gainline strong {
+        text-align: right;
+      }
+      .rail {
+        background: #f4f4f1;
+        height: 18px;
+        position: relative;
+      }
+      .rail:after {
+        content: "";
+        position: absolute;
+        left: 50%;
+        top: -4px;
+        bottom: -4px;
+        border-left: 1px solid #6f7a78;
+      }
+      .rail i {
+        display: block;
+        position: absolute;
+        height: 100%;
+      }
+      .resume {
+        font-size: 15px;
+        line-height: 1.55;
+        border-left: 3px solid var(--t);
+        padding: 12px 16px;
+        background: #eff6f2;
+        margin: 16px 0;
+      }
+      .tools select {
+        min-height: 38px;
+      }
+      .tools label {
+        min-width: 0;
+      }
+      nav button {
+        min-height: 37px;
+      }
+      .scroll {
+        overscroll-behavior-x: contain;
+      }
+      .scroll:focus-visible {
+        outline: 2px solid var(--t);
+      }
+      @media (max-width: 660px) {
+        .gainline {
+          font-size: 12px;
+          grid-template-columns: 65px 1fr 85px;
+          gap: 5px;
+        }
+        .card {
+          padding: 14px;
+        }
+        nav button {
+          min-height: 34px;
+        }
+        .eyebrow {
+          gap: 10px;
+        }
+        .tools select {
+          font-size: 14px;
+        }
+        .resume {
+          font-size: 14px;
+        }
+      }
+      @media print {
+        body {
+          background: #fff;
+          font-size: 11px;
+        }
+        .eyebrow {
+          color: black;
+        }
+        header svg {
+          display: none;
+        }
+        .kpis {
+          grid-template-columns: repeat(3, 1fr);
+        }
+        .kpis strong {
+          font-size: 18px;
+        }
+        .scroll {
+          overflow: visible;
+        }
+        table {
+          width: 100%;
+          min-width: 0;
+          font-size: 10px;
+        }
+        td,
+        th {
+          white-space: normal !important;
+          padding: 5px;
+        }
+        .card {
+          box-shadow: none;
+        }
+        .rail,
+        .bar i {
+          print-color-adjust: exact;
+        }
+        footer a {
+          color: inherit;
+        }
+      }
+      nav .in {
+        flex-wrap: wrap;
+        column-gap: clamp(12px, 1.9vw, 30px);
+        row-gap: 0;
+      }
+      @media (max-width: 1020px) {
+        nav button {
+          font-size: 13px;
+          padding: 8px 0;
+        }
+      }
+      @media (max-width: 650px) {
+        nav button {
+          font-size: 12px;
+          padding: 6px 0;
+        }
+      }
+      @media (max-width: 410px) {
+        .kpis strong {
+          font-size: 20px;
+        }
+      }
+      .resources {
+        display:flex;
+        flex-wrap:wrap;
+        gap:8px 22px;
+        margin-top:17px;
+        align-items:center;
+        font-size:14px;
+      }
+      .resources a {
+        color:#fff9ee;
+        font-weight:550;
+        text-decoration-color:#c4959e;
+        text-underline-offset:4px;
+        padding:3px 0;
+      }
+      .resources a:hover, .resources a:focus-visible {
+        color:#ffdfaa;
+        text-decoration-color:currentColor;
+      }
+      .resources a:focus-visible {outline:1.5px solid white;outline-offset:4px}
+      .resources small {font-size:11px;color:#f5e1ce;letter-spacing:0.03em}
+      @media (max-width:620px){
+        .resources {display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:6px; font-size:13px}
+        .resources a{min-height:25px}
+      }
+      @media print {.resources {display:none}}
+    </style>
+  </head>
+  <body>
+    <header>
+      <svg viewBox="0 0 640 240" aria-hidden="true" id="land"></svg>
+      <div class="in">
+        <div class="eyebrow">
+          <span>Étude économique indépendante</span
+          ><span>Guillaume Bousson</span>
+        </div>
+        <h1>Observatoire viticole du Languedoc</h1>
+        <p>
+          Aude et Hérault &nbsp; / &nbsp; Sorties de chais · Campagne 2026–2027
+          et année 2027
+        </p>
+        <div class="resources" role="group" aria-label="Publications et code">
+          <a target="_blank" rel="noopener" href="note-economique.pdf">Synthèse <small>PDF · 2 p.</small></a>
+          <a target="_blank" rel="noopener" href="etude-viticole.pdf">Étude <small>PDF · 25 p.</small></a>
+          <a target="_blank" rel="noopener" href="methodes-prevision.pdf">Méthodes <small>PDF · 6 p.</small></a>
+          <a target="_blank" rel="noopener" href="https://github.com/GuillaumeBousson/languedoc-wine-observatory">Code et données</a>
+        </div>
+      </div>
+    </header>
+    <nav aria-label="Vues de l’observatoire">
+      <div class="in" id="tabs"></div>
+    </nav>
+    <main id="app"><noscript>Activez JavaScript pour explorer les données. Les trois documents PDF restent accessibles en haut de page.</noscript></main>
+    <footer>
+      <div class="top">
+        <span
+          >DGDDI et DRAAF · Sorties observées jusqu’en juillet 2026 · 30
+          décembre 2026</span
+        ><span
+          ><a
+            href="https://www.douane.gouv.fr/la-douane/opendata/mots-cles/droit-de-circulation"
+            >États 161</a
+          >
+          &nbsp;
+          <a
+            href="https://www.douane.gouv.fr/la-douane/opendata/mots-cles/vigne-et-vin"
+            >Stocks et récoltes</a
+          ></span
+        >
+      </div>
+      <p>
+        Le périmètre départemental comprend des vins relevant de plusieurs
+        interprofessions. Une sortie de chai ne mesure pas un achat final. Cette
+        étude ne constitue pas une publication du CIVL.
+      </p>
+    </footer>
+    <div id="tip" class="tip" hidden></div>
+    <script>
+      /*DONNEES*/
+      /*NAVIGATION*/
+      /*VUES*/
+      /*CALENDRIER*/
+      render();
+    </script>
+  </body>
+</html>

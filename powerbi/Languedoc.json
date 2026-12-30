@@ -1,0 +1,13 @@
+{
+  "name": "Languedoc",
+  "dataColors": [
+    "#79243F",
+    "#14695C",
+    "#C89445",
+    "#784472",
+    "#314354"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#242C31",
+  "tableAccent": "#79243F"
+}
